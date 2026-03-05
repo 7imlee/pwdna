@@ -1,0 +1,1592 @@
+{
+    "discCombos": {
+        "DI": {
+            "title": {
+                "en": "The Trailblazer",
+                "cn": "开拓者"
+            },
+            "animals": {
+                "primary": "D",
+                "secondary": "I"
+            },
+            "emoji": "🚀",
+            "description": {
+                "en": "A dynamic powerhouse who combines decisive action with infectious enthusiasm. You naturally take charge while bringing others along for the journey.",
+                "cn": "结合果断行动与感染力热情的动力源。您自然地担任领导角色，同时带动他人一起前进。"
+            },
+            "strengths": {
+                "en": [
+                    "Visionary leadership",
+                    "Inspiring communicator",
+                    "Fast decision maker",
+                    "High energy driver",
+                    "Strategic networker"
+                ],
+                "cn": [
+                    "远见卓识的领导力",
+                    "鼓舞人心的沟通者",
+                    "快速决策者",
+                    "高能量驱动者",
+                    "战略型人脉构建者"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "May overlook details",
+                    "Can become impatient",
+                    "Tends to dominate conversations",
+                    "May not listen enough"
+                ],
+                "cn": [
+                    "可能忽视细节",
+                    "可能变得不耐烦",
+                    "倾向于主导对话",
+                    "可能倾听不足"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "CEO/Founder",
+                    "Sales Director",
+                    "Business Development",
+                    "Startup Leader",
+                    "Marketing Executive"
+                ],
+                "cn": [
+                    "CEO/创始人",
+                    "销售总监",
+                    "业务拓展",
+                    "创业领袖",
+                    "市场营销高管"
+                ]
+            },
+            "workStyle": {
+                "en": "Fast-paced, goal-oriented, and socially engaging. Thrives in dynamic environments with high visibility.",
+                "cn": "快节奏、目标导向且擅长社交互动。在高曝光的动态环境中蓬勃发展。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "The Trailblazer excels in roles requiring both strategic vision and interpersonal influence. Position them as the face of new initiatives, product launches, or market expansion efforts. They are exceptional at rallying teams around ambitious goals. Their ability to connect big-picture thinking with genuine relationship-building makes them invaluable for client-facing leadership roles. Trailblazers perform best when given autonomy to chart new territory while having a platform to share their vision.",
+                    "cn": "开拓者在需要战略远见和人际影响力的角色中表现出色。将他们定位为新项目、产品发布或市场拓展的代言人。他们在团结团队实现宏伟目标方面表现卓越。将宏观思维与真诚人际关系相结合的能力使他们在面向客户的领导角色中具有不可替代的价值。开拓者在被赋予开辟新领域的自主权同时拥有分享愿景的平台时表现最佳。"
+                },
+                "managementTips": {
+                    "en": "When managing a Trailblazer, provide clear objectives but avoid micromanaging. Give them high-profile projects where results are visible. Regular one-on-ones should focus on strategic discussions rather than operational details. Be direct in your feedback—they respect honesty. Encourage active listening and ensure they create space for quieter voices. Their energy is contagious, so channel it toward mentoring and culture-building.",
+                    "cn": "管理开拓者时，提供明确目标但避免微观管理。给他们可见度高的项目。定期一对一会议应专注于战略讨论而非运营细节。反馈要直接——他们尊重诚实。鼓励积极倾听，确保在会议中为更安静的声音创造空间。他们的能量具有感染力，因此将其引导到指导和文化建设中。"
+                },
+                "mismatchRisk": {
+                    "en": "Trailblazers struggle in environments emphasizing slow, methodical processes. Bureaucratic organizations with extensive approval chains frustrate them. Roles requiring extensive solitary work or meticulous documentation run counter to their strengths. They may clash with highly analytical cultures prioritizing data over intuition. Risk-averse cultures may find their boldness uncomfortable.",
+                    "cn": "开拓者在强调缓慢、有条不紊流程的环境中会挣扎。官僚组织会让他们沮丧。需要大量独立工作或细致文档的角色与这种优势相悖。他们可能与优先考虑数据而非直觉的分析型文化产生冲突。风险规避型文化可能会对他们的大胆感到不适。"
+                },
+                "growthFocus": {
+                    "en": "Develop patience and active listening skills. Practice letting others finish their thoughts. Work on detail orientation by creating checklists before implementation. Cultivate deeper analytical skills by spending time with data before making calls. Learn to celebrate small wins and steady progress, not just breakthrough achievements.",
+                    "cn": "培养耐心和积极倾听技能。练习让人说完即回应。通过在实施前创建检查清单来培养细节导向。在做出决策前花时间研究数据以培养分析能力。学会庆祝小胜利和稳定进展，而不仅仅是突破性成就。"
+                }
+            }
+        },
+        "DC": {
+            "title": {
+                "en": "The Strategist",
+                "cn": "战略家"
+            },
+            "animals": {
+                "primary": "D",
+                "secondary": "C"
+            },
+            "emoji": "🎯",
+            "description": {
+                "en": "A powerful combination of assertiveness and analytical thinking. You drive results through strategic planning and decisive execution.",
+                "cn": "果断性与分析思维的强大组合。您通过战略规划和果断执行推动成果。"
+            },
+            "strengths": {
+                "en": [
+                    "Strategic thinker",
+                    "Results-driven",
+                    "High standards",
+                    "Problem solver",
+                    "Efficient executor"
+                ],
+                "cn": [
+                    "战略思维",
+                    "结果导向",
+                    "高标准",
+                    "问题解决者",
+                    "高效执行者"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "May seem cold or distant",
+                    "Can be overly critical",
+                    "Impatient with inefficiency",
+                    "May dismiss emotions"
+                ],
+                "cn": [
+                    "可能显得冷漠疏远",
+                    "可能过于挑剔",
+                    "对低效率不耐烦",
+                    "可能忽视情感"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "COO",
+                    "Strategy Consultant",
+                    "Operations Director",
+                    "Investment Analyst",
+                    "Project Manager"
+                ],
+                "cn": [
+                    "首席运营官",
+                    "战略顾问",
+                    "运营总监",
+                    "投资分析师",
+                    "项目经理"
+                ]
+            },
+            "workStyle": {
+                "en": "Direct, efficient, and quality-focused. Prefers structured environments with clear metrics and measurable outcomes.",
+                "cn": "直接、高效、注重质量。偏好有明确指标和可衡量结果的结构化环境。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "The Strategist excels in roles requiring authoritative decision-making and rigorous analysis. They turn complex problems into actionable plans with a focus on quality. ideal for turnaround situations or high-stakes project leadership. They thrive when managing complex operations or leading due diligence. Consider them for roles where tough decisions and precise execution are non-negotiable.",
+                    "cn": "战略家在需要权威决策和严谨分析的角色中表现出色。他们将复杂问题转化为可执行计划，并关注质量。非常适合转型情况或高风险项目领导。他们在管理复杂运营或领导尽职调查时蓬勃发展。考虑将他们用于艰难决策和精确执行都是必不可少的角色。"
+                },
+                "managementTips": {
+                    "en": "Manage with a balance of challenge and respect. Engage them with intellectually stimulating problems. Avoid emotional appeals—present logical rationales. Create space for independent analysis but ensure team connection. Help them build awareness of their delivery style, as directness can intimidate. Channel perfectionism into system creation.",
+                    "cn": "在管理中平衡挑战与尊重。用智力刺激的问题吸引他们。避免情感诉求——呈现逻辑理由。为独立分析创造空间，但确保团队联系。帮助他们建立对自己表达方式的意识，因为直接性可能会让人害怕。将完美主义引导到系统创建中。"
+                },
+                "mismatchRisk": {
+                    "en": "Strategists face friction in highly collaborative, consensus-driven environments. Creative fields resisting measurement frustrate them. Roles requiring extensive nurturing or emotional support drain them. They struggle in cultures valuing harmony over honest critique. Unclear goals or political decision-making will lose their engagement.",
+                    "cn": "战略家在高度协作、共识导向的环境中面临摩擦。抵制量化的创意领域会挫败他们。需要大量培养或情感支持的角色会消耗他们。他们在重视和谐而非诚实批评的文化中挣扎。目标不明确或政治决策过程会失去他们的参与。"
+                },
+                "growthFocus": {
+                    "en": "Develop emotional intelligence and warmth. Practice acknowledging emotions as valid decision inputs. Work on delivering feedback with empathy. Build skills in curiosity about others' perspectives. Recognize that not every situation requires optimization. Learn to celebrate effort, not just outcomes.",
+                    "cn": "发展情商和温暖。练习承认情感是有效的决策输入。努力带着同理心提供反馈。培养对他人观点的好奇心。认识到并非每种情况都需要优化。学会庆祝努力，而不仅仅是结果。"
+                }
+            }
+        },
+        "DS": {
+            "title": {
+                "en": "The Anchor",
+                "cn": "定锚者"
+            },
+            "animals": {
+                "primary": "D",
+                "secondary": "S"
+            },
+            "emoji": "⚓",
+            "description": {
+                "en": "A grounded leader who combines drive with dependability. You push for results while maintaining team stability.",
+                "cn": "结合驱动力与可靠性的稳健领导者。您推动成果的同时保持团队稳定。"
+            },
+            "strengths": {
+                "en": [
+                    "Reliable achiever",
+                    "Consistent performer",
+                    "Protective leader",
+                    "Goal-oriented",
+                    "Team stabilizer"
+                ],
+                "cn": [
+                    "可靠的成就者",
+                    "稳定的执行者",
+                    "保护型领导",
+                    "目标导向",
+                    "团队稳定剂"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Resistant to rapid change",
+                    "May be stubborn",
+                    "Can be overly protective",
+                    "Slow to delegate"
+                ],
+                "cn": [
+                    "抵制快速变化",
+                    "可能固执",
+                    "可能过度保护",
+                    "授权缓慢"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Operations Manager",
+                    "Production Director",
+                    "Facilities Manager",
+                    "Branch Manager",
+                    "Logistics Lead"
+                ],
+                "cn": [
+                    "运营经理",
+                    "生产总监",
+                    "设施经理",
+                    "分公司经理",
+                    "物流负责人"
+                ]
+            },
+            "workStyle": {
+                "en": "Steady and determined. Focuses on sustainable results and building reliable systems and teams.",
+                "cn": "稳定且有决心。专注于可持续成果和建立可靠的系统与团队。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "The Anchor excels in operational leadership where consistent execution matters. Perfect for maintaining momentum while pushing for improvement. Position them as guardians of quality in production or operations. Their protective nature builds loyal teams. They thrive when responsible for tangible outputs with clear metrics. Valuable during stabilization phases.",
+                    "cn": "定锚者在运营领导中表现出色，一致执行至关重要。非常适合在保持势头的同时推动改进。将他们定位为生产或运营质量的守护者。他们的保护天性建立了忠诚的团队。当负责有明确指标的有形产出时，他们会蓬勃发展。在稳定阶段非常有价值。"
+                },
+                "managementTips": {
+                    "en": "Provide clear expectations and give space to deliver. Communicate changes early and explain reasoning. Build trust by being reliable. Recognize steady contributions publicly. Give them time to process significant shifts. Help them become comfortable with delegation. Listen to their pushback—it often contains valid risk assessments.",
+                    "cn": "提供明确期望并给空间交付。提前沟通变化并解释原因。通过可靠建立信任。公开认可稳定贡献。给他们时间处理重大转变。帮助他们适应授权。倾听他们的反击——通常包含有效的风险评估。"
+                },
+                "mismatchRisk": {
+                    "en": "Anchors struggle in highly dynamic environments with shifting priorities. chaotic startup cultures feel unstable to them. Roles requiring extensive networking or public speaking drain energy. They clash with risk-embracing leaders who view caution as resistance. Remote roles preventing team connection are problematic.",
+                    "cn": "定锚者在优先事项变化的动态环境中挣扎。混乱的创业文化让他们感觉不稳定。需要大量社交或演讲的角色消耗精力。他们与将谨慎视为阻力的风险拥抱型领导发生冲突。阻止团队联系的远程角色是有问题的。"
+                },
+                "growthFocus": {
+                    "en": "Develop flexibility and comfort with ambiguity. Practice embracing change as opportunity. Work on delegating completely. Build tolerance for experimentation with small pilots. Practice articulating vision, not just execution. Recognize that some instability enables growth. Learn to move faster in certain situations.",
+                    "cn": "发展灵活性和对模糊性的适应。练习将变化视为机会。努力完全授权。通过小规模试点建立对实验的容忍度。练习阐述愿景，不仅是执行。认识到不稳定性促进增长。学会在某些情况下更快行动。"
+                }
+            }
+        },
+        "ID": {
+            "title": {
+                "en": "The Influencer",
+                "cn": "影响者"
+            },
+            "animals": {
+                "primary": "I",
+                "secondary": "D"
+            },
+            "emoji": "⭐",
+            "description": {
+                "en": "A charismatic leader who combines social energy with ambitious drive. You inspire action through enthusiasm and vision.",
+                "cn": "结合社交能量与雄心驱动力的魅力领导者。您通过热情和愿景激励行动。"
+            },
+            "strengths": {
+                "en": [
+                    "Natural motivator",
+                    "Persuasive speaker",
+                    "Relationship builder",
+                    "Bold initiator",
+                    "Optimistic leader"
+                ],
+                "cn": [
+                    "天生激励者",
+                    "有说服力的演讲者",
+                    "关系建设者",
+                    "大胆发起者",
+                    "乐观领导者"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "May overpromise",
+                    "Can be disorganized",
+                    "Avoids negative confrontation",
+                    "Emotional decision making"
+                ],
+                "cn": [
+                    "可能过度承诺",
+                    "可能杂乱无章",
+                    "回避负面对抗",
+                    "情感化决策"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Brand Ambassador",
+                    "Sales Lead",
+                    "Public Relations",
+                    "Team Coach",
+                    "Event Director"
+                ],
+                "cn": [
+                    "品牌大使",
+                    "销售负责人",
+                    "公共关系",
+                    "团队教练",
+                    "活动总监"
+                ]
+            },
+            "workStyle": {
+                "en": "Energetic, collaborative, and people-focused. Thrives in roles with high visibility and social interaction.",
+                "cn": "充满活力、协作、以人为本。在高曝光和社交互动的角色中蓬勃发展。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "The Influencer shines in roles requiring public representation and team motivation. Exceptional at creating enthusiasm for new initiatives. Position them as champions for change or cultural transformation. Invaluable for roles spanning multiple stakeholders. Use them to rally support or rebuild morale. They excel at making others feel valued.",
+                    "cn": "影响者在需要公众代表和团队激励的角色中光芒四射。在为新举措创造热情方面表现卓越。将他们定位为变革或文化转型的倡导者。在跨越多个利益相关者的角色中具有不可替代的价值。利用他们争取支持或重建士气。他们擅长让他人感到被重视。"
+                },
+                "managementTips": {
+                    "en": "Channel energy productively while providing guardrails. Give public platforms and recognition. Set clear deadlines with check-ins. Help build systems for organization. Lead with relationship when addressing performance. Pair with detail-oriented colleagues. Encourage analytical decision-making alongside enthusiasm.",
+                    "cn": "在提供保障的同时建设性地引导能量。给予公共平台和认可。设定明确截止日期并检查。帮助建立组织系统。解决绩效问题时以关系为先。与注重细节的同事配对。鼓励在热情之外进行分析性决策。"
+                },
+                "mismatchRisk": {
+                    "en": "Influencers struggle in isolated, back-office roles. Highly technical positions drain energy. They clash with overly critical managers focused on mistakes. Cultures viewing expressiveness as unprofessional constrain them. Roles requiring extensive documentation are poor fits. Transactional relationship environments reduce engagement.",
+                    "cn": "影响者在孤立的后台角色中挣扎。高度技术性职位消耗精力。他们与注重错误的挑剔管理者发生冲突。将表达性视为不专业的文化限制了他们。需要大量文档的角色不适合。交易性关系环境降低参与度。"
+                },
+                "growthFocus": {
+                    "en": "Build substance beneath charisma. Develop follow-through discipline. Practice difficult conversations directly. Build analytical skills to support instincts. Work on listening as much as speaking. Develop patience for detailed work. Recognize not everyone is energized by interaction. Add reliability to your inspirational nature.",
+                    "cn": "在魅力之下建立实质。培养执行纪律。练习直接进行困难对话。培养分析技能支持直觉。努力倾听和说话一样多。培养对详细工作的耐心。认识到并非每个人都受互动激励。为您鼓舞人心的天性增添可靠性。"
+                }
+            }
+        },
+        "IS": {
+            "title": {
+                "en": "The Harmonizer",
+                "cn": "协调者"
+            },
+            "animals": {
+                "primary": "I",
+                "secondary": "S"
+            },
+            "emoji": "🕊️",
+            "description": {
+                "en": "A warm, supportive leader who brings people together. Balance social enthusiasm with steady reliance.",
+                "cn": "一位温暖、支持型的领导者，能将人们凝聚在一起。平衡社交热情与稳重可靠。"
+            },
+            "strengths": {
+                "en": [
+                    "Empathetic listener",
+                    "Team builder",
+                    "Supportive coach",
+                    "Patient mediator",
+                    "Consistent friend"
+                ],
+                "cn": [
+                    "同理心倾听者",
+                    "团队建设者",
+                    "支持型教练",
+                    "耐心调解员",
+                    "始终如一的朋友"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Avoids conflict",
+                    "Difficulty saying no",
+                    "Takes criticism personally",
+                    "May delay decisions"
+                ],
+                "cn": [
+                    "回避冲突",
+                    "难以说不",
+                    "将批评个人化",
+                    "可能推迟决策"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "HR Director",
+                    "Customer Success",
+                    "Counselor",
+                    "Community Manager",
+                    "Trainer"
+                ],
+                "cn": [
+                    "人力资源总监",
+                    "客户成功",
+                    "顾问",
+                    "社区经理",
+                    "培训师"
+                ]
+            },
+            "workStyle": {
+                "en": "Friendly, steady, and inclusive. Prefers harmonious environments where everyone feels valued.",
+                "cn": "友好、稳重且包容。偏好和谐环境，每个人都感到被重视。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Ultimate team glue, excelling in HR, customer success, or account management. Perfect for stabilizing teams or bridging gaps. Shine when onboarding new employees. Excellent mediators for conflicting parties due to non-judgmental listening. Best used to improve culture and retention.",
+                    "cn": "终极团队粘合剂，擅长HR、客户成功或客户管理。非常适合稳定团队或弥合差距。在入职新员工时发光。因非评判性倾听而成为优秀的调解人。最适合用于改善文化和保留率。"
+                },
+                "managementTips": {
+                    "en": "Use gentle, supportive approach. Value them as a person. Frequent informal check-ins work best. Use 'sandwich method' for feedback. Encourage assertiveness as 'helping the team'. Protect from aggressive colleagues. Validate feelings before expecting change adoption.",
+                    "cn": "使用温和、支持性方法。重视他们个人。频繁非正式检查最好。反馈使用“三明治法”。鼓励自信作为“帮助团队”。保护免受激进同事伤害。在期望采用变革前验证感受。"
+                },
+                "mismatchRisk": {
+                    "en": "Stress in cutthroat sales or aggressive environments. Struggle with firing or bad news delivery. Dislike undefined roles in chaotic startups. High-pressure crisis management can paralyze. Unhappy in isolated roles. Burnout risk in service roles without boundaries.",
+                    "cn": "在残酷销售或激进环境中感到压力。在解雇或传达坏消息时挣扎。不喜欢混乱初创企业中未定义的角色。高压危机管理可能致瘫。在孤立角色中不快乐。无界限服务角色有倦怠风险。"
+                },
+                "growthFocus": {
+                    "en": "Develop compassionate assertiveness. Practice saying 'no'. Distinguish nice vs kind. Separate personal worth from approval. Develop thick skin for criticism. Practice 80% information decisions. Understand healthy conflict promotes growth.",
+                    "cn": "发展富有同情心的自信。练习说“不”。区分“好人”与“善良”。将个人价值与认可分开。对批评培养厚脸皮。练习80%信息决策。理解健康冲突促进增长。"
+                }
+            }
+        },
+        "IC": {
+            "title": {
+                "en": "The Evaluator",
+                "cn": "评估者"
+            },
+            "animals": {
+                "primary": "I",
+                "secondary": "C"
+            },
+            "emoji": "🎭",
+            "description": {
+                "en": "Creative yet precise. Generate exciting ideas and analyze with logic.",
+                "cn": "既有创造力又精确。产生令人兴奋的想法并用逻辑分析。"
+            },
+            "strengths": {
+                "en": [
+                    "Creative solver",
+                    "Articulate speaker",
+                    "Detail presenter",
+                    "Fact persuasion",
+                    "Quality advocate"
+                ],
+                "cn": [
+                    "创造性解决者",
+                    "善于表达",
+                    "细节展示",
+                    "事实说服",
+                    "质量倡导"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Analysis paralysis",
+                    "Moody",
+                    "Sensitive to criticism",
+                    "Overthinks social"
+                ],
+                "cn": [
+                    "分析瘫痪",
+                    "情绪化",
+                    "对批评敏感",
+                    "过度思考社交"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Product Manager",
+                    "UX Researcher",
+                    "Creative Director",
+                    "Technical Sales",
+                    "Instructional Designer"
+                ],
+                "cn": [
+                    "产品经理",
+                    "UX研究员",
+                    "创意总监",
+                    "技术销售",
+                    "教学设计"
+                ]
+            },
+            "workStyle": {
+                "en": "Expressive perfectionist. Creates high-quality, engaging work.",
+                "cn": "表达型完美主义者。创造高质量、吸引人的作品。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Bridge technical and creative teams. Translate data into stories. Excel in product management and UX. Good at critiquing own creative output. Valuable in pre-sales engineering. Need time to prepare thoroughly.",
+                    "cn": "连接技术和创意团队。将数据转化为故事。擅长产品管理和UX。善于批评自己的创意产出。在售前工程中有价值。需要时间彻底准备。"
+                },
+                "managementTips": {
+                    "en": "Validate ideas publicly, accuracy privately. Give clear boundaries for analysis vs presentation. Provide variety and structure. Avoid scheduling micromanagement. Help establish 'good enough' criteria. Objective, logical feedback is best.",
+                    "cn": "公开验证想法，私下验证准确性。给出分析与展示的明确界限。提供多样性和结构。避免日程微观管理。帮助建立“足够好”标准。客观、逻辑的反馈最好。"
+                },
+                "mismatchRisk": {
+                    "en": "Struggle in 'move fast break things' modes. Stressed by cold calling. Bored by pure data entry. Clash with dominant leaders demanding instant answers. Frustrated by vague quality standards. Burnout risk with relentless deadlines.",
+                    "cn": "在“快速行动打破常规”模式中挣扎。受电话推销压力。被纯数据录入无聊。与要求即时回答的主导领导冲突。被模糊质量标准挫败。无情截止日期有倦怠风险。"
+                },
+                "growthFocus": {
+                    "en": "Overcome imposter syndrome. Separate self-worth from work perfection. Release drafts early. Silence inner critic during brainstorming. Accept you can't please everyone. Trust accumulated knowledge for spontaneous interaction.",
+                    "cn": "克服冒名顶替综合症。将自我价值与工作完美分开。早发布草稿。头脑风暴时平息内心批评。接受无法取悦所有人。信任积累知识进行自发互动。"
+                }
+            }
+        },
+        "SD": {
+            "title": {
+                "en": "The Guardian",
+                "cn": "守护者"
+            },
+            "animals": {
+                "primary": "S",
+                "secondary": "D"
+            },
+            "emoji": "🛡️",
+            "description": {
+                "en": "Determined, practical leader. Get things done through steady persistence.",
+                "cn": "坚定、务实的领导者。通过稳步坚持完成任务。"
+            },
+            "strengths": {
+                "en": [
+                    "Tenacious",
+                    "Practical",
+                    "Loyal defender",
+                    "Systematic",
+                    "Reliable authority"
+                ],
+                "cn": [
+                    "顽强",
+                    "务实",
+                    "忠诚捍卫者",
+                    "系统化",
+                    "可靠权威"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Change resistant",
+                    "Blunt",
+                    "Grudges",
+                    "Improvisation difficulty"
+                ],
+                "cn": [
+                    "抗拒变化",
+                    "生硬",
+                    "记仇",
+                    "即兴困难"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Operations Manager",
+                    "Quality Director",
+                    "Compliance Officer",
+                    "Technical Lead",
+                    "Administrator"
+                ],
+                "cn": [
+                    "运营经理",
+                    "质量总监",
+                    "合规官",
+                    "技术负责",
+                    "管理员"
+                ]
+            },
+            "workStyle": {
+                "en": "Grounded, hardworking, serious. Focus on correct completion and protection.",
+                "cn": "脚踏实地，勤奋，严肃。专注于正确完成和保护。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Enforce standards and manage logistics. Combine drive with patience. Stabilize chaotic departments. Excellent at accountability. Position in vendor management or safety oversight. Protect teams fiercely.",
+                    "cn": "执行标准和管理物流。结合动力与耐心。稳定混乱部门。擅长问责。安置在供应商管理或安全监督。激烈保护团队。"
+                },
+                "managementTips": {
+                    "en": "Respect competence and autonomy. Provide resources, not cheerleading. Be direct and logical. Involve in planning early. Recognize loyalty tangibly. Help prioritize. Listen to risk assessments.",
+                    "cn": "尊重能力和自主。提供资源而非啦啦队。直接且逻辑化。尽早参与计划。有形认可忠诚。帮助优先排序。倾听风险评估。"
+                },
+                "mismatchRisk": {
+                    "en": "Struggle in visionary environments. Frustrated by indecisive leaders. Drained by emotional labor or entertaining. Clash with disorganized colleagues. Uncomfortable without hierarchy. Obstructive if change feels reckless.",
+                    "cn": "在远见环境中挣扎。被优柔寡断领导挫败。被情感劳动或招待消耗。与无组织同事冲突。无等级感到不适。若变革鲁莽则阻碍。"
+                },
+                "growthFocus": {
+                    "en": "Develop flexibility in communication. Distinguish different vs wrong. Delegate results, not methods. Express warmth verbally. Patience with social colleagues. Let go of grudges. Value speed sometimes.",
+                    "cn": "发展沟通灵活性。区分不同与错误。授权结果而非方法。口头表达温暖。对社交同事耐心。放下怨恨。有时重视速度。"
+                }
+            }
+        },
+        "SI": {
+            "title": {
+                "en": "The Relater",
+                "cn": "联络者"
+            },
+            "animals": {
+                "primary": "S",
+                "secondary": "I"
+            },
+            "emoji": "🤝",
+            "description": {
+                "en": "People-oriented stabilizer. Build networks through care and support.",
+                "cn": "以人为本的稳定剂。通过关怀和支持建立网络。"
+            },
+            "strengths": {
+                "en": [
+                    "Loyal player",
+                    "Listener",
+                    "Patient teacher",
+                    "Networker",
+                    "Conflict diffuser"
+                ],
+                "cn": [
+                    "忠诚成员",
+                    "倾听者",
+                    "耐心老师",
+                    "网络者",
+                    "冲突化解"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Over-accommodating",
+                    "Stability fear",
+                    "Personalizes things",
+                    "Passive resistance"
+                ],
+                "cn": [
+                    "过度迁就",
+                    "稳定恐惧",
+                    "个人化",
+                    "被动抵抗"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Account Manager",
+                    "Educator",
+                    "Admin Assistant",
+                    "Recruiter",
+                    "Service Manager"
+                ],
+                "cn": [
+                    "客户经理",
+                    "教育者",
+                    "行政助理",
+                    "招聘",
+                    "服务经理"
+                ]
+            },
+            "workStyle": {
+                "en": "Supportive, methodical. Likes clear roles and close relationships.",
+                "cn": "支持性，有条理。喜欢清晰角色和亲密关系。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Retention and relationship building. Ideal account managers. Good for training and service contracts. Team heart. Stabilize volatile situations. Administrative roles with human interaction. Stable change influencers.",
+                    "cn": "保留和关系建设。理想客户经理。适合培训和服务合同。团队心脏。稳定动荡局面。有人际互动的行政角色。稳定变革影响者。"
+                },
+                "managementTips": {
+                    "en": "Create safe personal connection. Provide security assurances. Define changes early. Check workload to prevent burnout. Maximize encouragement. Encourage safe comfort zone steps. Time to socialize is vital.",
+                    "cn": "建立安全个人联系。提供安全保证。尽早定义变化。检查工作量防倦怠。最大化鼓励。鼓励安全舒适区步骤。社交时间至关重要。"
+                },
+                "mismatchRisk": {
+                    "en": "Wither in aggressive conflict cultures. Distress terminating employees. Struggle with ambiguity. Demotivated by competitive quotas. Depressed by isolation. Passive-aggressive if treated unfairly.",
+                    "cn": "在激进冲突文化中枯萎。解雇员工痛苦。在模糊中挣扎。被竞争配额降低动力。因孤立抑郁。若不公则消极抵抗。"
+                },
+                "growthFocus": {
+                    "en": "Develop assertiveness and boundaries. State needs clearly. Constructive conflict prevents disease. Separate business from feelings. Embrace necessary change. Speed up low-risk decisions. Respect over popularity.",
+                    "cn": "发展自信和界限。清晰陈述需求。建设性冲突预防疾病。将商业与情感分开。拥抱必要变革。加快低风险决策。尊重胜于受欢迎。"
+                }
+            }
+        },
+        "SC": {
+            "title": {
+                "en": "The Specialist",
+                "cn": "专家"
+            },
+            "animals": {
+                "primary": "S",
+                "secondary": "C"
+            },
+            "emoji": "🔬",
+            "description": {
+                "en": "Precise and steady. You are a reliable expert who ensures accuracy and stability.",
+                "cn": "精确且稳重。您是一位确保准确性和稳定性的可靠专家。"
+            },
+            "strengths": {
+                "en": [
+                    "Detail expert",
+                    "Patient analyst",
+                    "Process oriented",
+                    "Reliable finisher",
+                    "Calm under pressure"
+                ],
+                "cn": [
+                    "细节专家",
+                    "耐心分析师",
+                    "流程导向",
+                    "可靠完成者",
+                    "压力下冷静"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Risk averse",
+                    "Slow to change",
+                    "Non-verbal",
+                    "Undervalues self"
+                ],
+                "cn": [
+                    "规避风险",
+                    "改变缓慢",
+                    "非语言",
+                    "低估自己"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Research Scientist",
+                    "Accountant",
+                    "Developer",
+                    "Actuary",
+                    "Quality Control"
+                ],
+                "cn": [
+                    "研究科学家",
+                    "会计",
+                    "开发人员",
+                    "精算师",
+                    "质量控制"
+                ]
+            },
+            "workStyle": {
+                "en": "Quiet, accurate, thorough. Prefers solitary work with clear guidelines.",
+                "cn": "安静、准确、彻底。偏好有明确指导方针的独立工作。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Deep technical work requiring precision. Quality assurance, auditing, research. Creating detailed documentation. maintaining complex systems without error. Analyzing historical data for trends.",
+                    "cn": "需要精确的深度技术工作。质量保证、审计、研究。创建详细文档。无误维护复杂系统。分析历史数据趋势。"
+                },
+                "managementTips": {
+                    "en": "Give detailed instructions and time. Value accuracy over speed. Provide quiet environment. Avoid sudden changes. Ask for their opinion directly—they won't volunteer it. Reward with certification/training.",
+                    "cn": "给予详细指示和时间。重视准确性胜过速度。提供安静环境。避免突然变化。直接征求意见——他们不会主动。用认证/培训奖励。"
+                },
+                "mismatchRisk": {
+                    "en": "Chaotic environments. Public speaking roles. Sales with aggressive targets. Leadership requiring constant motivation of others. Work with no clear standards.",
+                    "cn": "混乱环境。公开演讲角色。有激进目标的销售。需要持续激励他人的领导。没有明确标准的工作。"
+                },
+                "growthFocus": {
+                    "en": "Voice opinions earlier. Accept 'good enough' to move faster. Adapt to change more quickly. Build relationships outside immediate team. Share knowledge proactively.",
+                    "cn": "更早表达意见。接受“足够好”以加快速度。更快适应变化。在直接团队之外建立关系。主动分享知识。"
+                }
+            }
+        },
+        "CD": {
+            "title": {
+                "en": "The Architect",
+                "cn": "架构师"
+            },
+            "animals": {
+                "primary": "C",
+                "secondary": "D"
+            },
+            "emoji": "📐",
+            "description": {
+                "en": "Analytical and driving. You build efficient systems and demand high standards from everyone.",
+                "cn": "分析性且有驱动力。您建立高效系统并对每个人要求高标准。"
+            },
+            "strengths": {
+                "en": [
+                    "System improver",
+                    "Objective critic",
+                    "Efficient planner",
+                    "High standards",
+                    "Problem diagnosis"
+                ],
+                "cn": [
+                    "系统改进者",
+                    "客观批评家",
+                    "高效规划者",
+                    "高标准",
+                    "问题诊断"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Perfectionist",
+                    "Critical",
+                    "Impatient with incompetence",
+                    "Hard to please"
+                ],
+                "cn": [
+                    "完美主义",
+                    "挑剔",
+                    "对无能不耐烦",
+                    "难以取悦"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "CFO",
+                    "Systems Architect",
+                    "Lead Engineer",
+                    "Surgeon",
+                    "Auditor"
+                ],
+                "cn": [
+                    "首席财务官",
+                    "系统架构师",
+                    "首席工程师",
+                    "外科医生",
+                    "审计师"
+                ]
+            },
+            "workStyle": {
+                "en": "Disciplined, logical, efficient. Focuses on structure and correctness.",
+                "cn": "纪律严明、逻辑性强、高效。专注于结构和正确性。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Designing complex systems. Financial oversight and restructuring. Troubleshooting critical failures. Establishing compliance frameworks. Leading technical teams where respect is earned by competence.",
+                    "cn": "设计复杂系统。财务监督和重组。排除关键故障。建立合规框架。领导技术团队，通过能力赢得尊重。"
+                },
+                "managementTips": {
+                    "en": "Respect their logic. specific feedback. Don't micromanage if they are delivering quality. Listen to their warnings. Encourage them to mentor rather than criticize.",
+                    "cn": "尊重他们的逻辑。具体反馈。如果他们交付质量，不要微观管理。倾听他们的警告。鼓励他们指导而非批评。"
+                },
+                "mismatchRisk": {
+                    "en": "Highly social, unstructured roles. Sales requiring relationship over specs. Environments tolerating mediocrity. Roles where feelings matter more than facts.",
+                    "cn": "高度社交、无结构的角色。需要关系胜过规格的销售。容忍平庸的环境。情感比事实更重要的角色。"
+                },
+                "growthFocus": {
+                    "en": "Balance critique with praise. Accept human error. Develop patience. Smile more. Focus on the 80/20 rule. Delegate without hovering.",
+                    "cn": "平衡批评与赞扬。接受人为错误。培养耐心。多微笑。专注于80/20法则。授权而不徘徊。"
+                }
+            }
+        },
+        "CI": {
+            "title": {
+                "en": "The Designer",
+                "cn": "设计师"
+            },
+            "animals": {
+                "primary": "C",
+                "secondary": "I"
+            },
+            "emoji": "✏️",
+            "description": {
+                "en": "Creative and accurate. You bring flair to details and quality to presentation.",
+                "cn": "有创意且准确。您为细节增添光彩，为展示增添质量。"
+            },
+            "strengths": {
+                "en": [
+                    "Creative detailer",
+                    "Witty speaker",
+                    "Quality presenter",
+                    "Observant",
+                    "Unique perspective"
+                ],
+                "cn": [
+                    "创意细节者",
+                    "机智演讲者",
+                    "质量展示者",
+                    "观察力强",
+                    "独特视角"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Over-analysis",
+                    "Sensitive",
+                    "Sarcastic",
+                    "Hard to finish"
+                ],
+                "cn": [
+                    "过度分析",
+                    "敏感",
+                    "讽刺",
+                    "难以完成"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Architect",
+                    "Graphic Designer",
+                    "Editor",
+                    "Market Analyst",
+                    "Critic"
+                ],
+                "cn": [
+                    "建筑师",
+                    "平面设计师",
+                    "编辑",
+                    "市场分析师",
+                    "评论家"
+                ]
+            },
+            "workStyle": {
+                "en": "Expressive and precise. Likes to work on specific items until perfect.",
+                "cn": "富有表现力且精确。喜欢处理具体项目直到完美。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Role requiring critique + presentation. Art direction. Technical writing. Specialized sales. Analyzing customer feedback patterns.",
+                    "cn": "需要批评+展示的角色。艺术指导。技术写作。专业销售。分析客户反馈模式。"
+                },
+                "managementTips": {
+                    "en": "Praise their unique insight. Give time to perfect their part. Don't pressure for instant answers. Validate their feelings privately. Help them finish projects.",
+                    "cn": "赞扬独特见解。给时间完善部分。不要强迫即时回答。私下验证感受。帮助完成项目。"
+                },
+                "mismatchRisk": {
+                    "en": "High volume, low quality work. Cold canvassing. Environments without aesthetic or logic. Confrontational management.",
+                    "cn": "大批量低质量工作。陌生拜访。没有审美或逻辑的环境。对抗性管理。"
+                },
+                "growthFocus": {
+                    "en": "Finish what you start. Accept constructive criticism. Don't get lost in details. Connect with people, not just ideas. Be direct, not sarcastic.",
+                    "cn": "有始有终。接受建设性批评。不要迷失在细节中。与人联系，不仅是想法。直接，不要讽刺。"
+                }
+            }
+        },
+        "CS": {
+            "title": {
+                "en": "The Practitioner",
+                "cn": "从业者"
+            },
+            "animals": {
+                "primary": "C",
+                "secondary": "S"
+            },
+            "emoji": "📊",
+            "description": {
+                "en": "Steady and precise. You are the rock of accuracy and reliability.",
+                "cn": "稳重且精确。您是准确性和可靠性的基石。"
+            },
+            "strengths": {
+                "en": [
+                    "Accurate",
+                    "Patient",
+                    "Systematic",
+                    "Diplomatic facts",
+                    "Prepared"
+                ],
+                "cn": [
+                    "准确",
+                    "耐心",
+                    "系统化",
+                    "外交事实",
+                    "有准备"
+                ]
+            },
+            "challenges": {
+                "en": [
+                    "Fear of mistakes",
+                    "Slow decision",
+                    "Internalizes stress",
+                    "Over-prepares"
+                ],
+                "cn": [
+                    "害怕错误",
+                    "决策慢",
+                    "内化压力",
+                    "过度准备"
+                ]
+            },
+            "bestRoles": {
+                "en": [
+                    "Data Scientist",
+                    "Pharmacist",
+                    "Engineer",
+                    "Researcher",
+                    "Accountant"
+                ],
+                "cn": [
+                    "数据科学家",
+                    "药剂师",
+                    "工程师",
+                    "研究员",
+                    "会计"
+                ]
+            },
+            "workStyle": {
+                "en": "Quiet, careful, organized. Likes standard procedures and peace.",
+                "cn": "安静、仔细、有条理。喜欢标准程序和和平。"
+            },
+            "analysis": {
+                "bestUse": {
+                    "en": "Environments needing high accuracy and stability. Lab work, database management. Safety protocols. Long term planning based on data.",
+                    "cn": "需要高准确性和稳定性的环境。实验室工作，数据库管理。安全协议。基于数据的长期规划。"
+                },
+                "managementTips": {
+                    "en": "Provide clear, written instructions. Give ample warning for change. Don't force public speaking. Respect their privacy. Value their caution.",
+                    "cn": "提供清晰书面指示。给变化充足预警。不强迫公开演讲。尊重隐私。重视谨慎。"
+                },
+                "mismatchRisk": {
+                    "en": "Sales floor. Crisis management. Startup pivot culture. Ambiguous leadership. High conflict zones.",
+                    "cn": "销售现场。危机管理。初创转型文化。模糊领导。高冲突区域。"
+                },
+                "growthFocus": {
+                    "en": "Take calculated risks. Share thoughts before perfection. Speed up routine decisions. Accept that mistakes happen. Trust your intuition sometimes.",
+                    "cn": "承担计算过的风险。在完美前分享想法。加快常规决策。接受错误发生。有时信任直觉。"
+                }
+            }
+        }
+    },
+    "numerology": {
+        "lifePath": {
+            "1": {
+                "number": 1,
+                "name": {
+                    "en": "The Pioneer",
+                    "cn": "领航员"
+                },
+                "element": {
+                    "en": "Fire",
+                    "cn": "火"
+                },
+                "color": "red",
+                "description": {
+                    "en": "Independent, leadership-oriented, pioneering spirit.",
+                    "cn": "独立性强、具备领导力和开拓精神。在工作中敢于担责，勇于创新。"
+                },
+                "traits": {
+                    "en": [
+                        "Independent",
+                        "Ambitious",
+                        "Initiative"
+                    ],
+                    "cn": [
+                        "独立性",
+                        "有抱负",
+                        "主动性"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Egocentric",
+                        "Impulsive"
+                    ],
+                    "cn": [
+                        "自我中心",
+                        "冲动"
+                    ]
+                },
+                "impression": {
+                    "en": "The Pioneer projects an immediate and unmistakable aura of confidence and authority. When you enter a room, your presence is felt instantly, not through loud proclamations, but through a certain decisive elegance in your bearing. People perceive you as a natural-born leader, someone who isn't afraid to take the driver's seat during times of uncertainty or crisis. Your direct communication style and unwavering gaze suggest a person of high integrity and clear vision. To peers and subordinates alike, you appear as the archetypal problem-solver—someone who welcomes challenges and faces them with a pioneering spirit. However, this intense focus and self-assuredness can sometimes be misinterpreted as arrogance or an unwillingness to listen. You give off the impression of being a 'lone wolf' who is perfectly capable of succeeding without help, which can be both inspiring to those who follow you and intimidating to those who wish to partner with you. Your social signature is one of power, innovation, and an unshakeable belief in your own capabilities.",
+                    "cn": "领航员给人的初次印象通常非常鲜明且富有冲击力。当你走进一个空间，你的气场往往能迅速吸引他人的目光。你散发出一种浑然天成的权威感和自信心，这种特质并非通过言语刻意炫耀，而是从你果断的举止和坚毅的眼神中自然流露。在同事和朋友眼中，你是一个不畏艰难、敢于在危急时刻挺身而出挑大梁的人。你的直率和坦诚让人觉得可靠，但有时这种强烈的自信也可能在无意中给人带来压迫感，让人觉得你是一个非常有主见、甚至有些霸道且不容易被说服的人。这种“天生领袖”特质是你最核心的社交标签。"
+                },
+                "selfPursuit": {
+                    "en": "At the core of a Life Path 1 individual is an unquenchable thirst for independence, innovation, and the mastery of their own destiny. You are not satisfied with merely following the beaten path or achieving success as defined by others; you feel a profound, intrinsic need to blaze your own trail and leave a distinctive, perhaps even revolutionary, mark on the world. For you, the meaning of life is found in the pursuit of the 'new'—the new idea, the new business, or the new way of living. You are driven by a need to be first and to be the best in your chosen field. This pursuit often manifests as a restless energy that pushes you toward constant self-improvement and boundary-breaking. You value autonomy above all else and will often sacrifice comfort or social harmony to maintain your creative freedom. Your ultimate goal is to reach a level of self-mastery where you can act according to your own inner compass, leading others not by force, but by the sheer brilliance of your example.",
+                    "cn": "1号人的内心深处燃着一团永不熄灭的火焰，那是对独立、自主和卓越的极致渴求。你的人生目标绝不仅仅是跟随大众获得世俗意义上的成功，更是要在你所选择的职业或生命领域内，留下属于你个人的、独特的、甚至具有开创性的烙印。你极度厌恶被平庸和陈规旧矩所束缚，对你而言，人生的意义体现在不断挑战自我边界、实现从零到一的跨越。这种追求赋予了你极强的行动力和创新意识，但也让你在追求目标的道路上时常感到孤独，因为你总是那个跑在最前面、指引方向的人。"
+                },
+                "familyInfluence": {
+                    "en": "The foundational layers of your personality were likely shaped by a childhood environment that demanded early maturity or independence. You may have been raised in a household where high expectations were the norm, or perhaps family circumstances dictated that you take on significant responsibilities at an unusually early age. This 'trial by fire' taught you that you could rely on yourself and developed your formidable will and competitive edge. However, it may have also instilled a subconscious belief that vulnerability is a weakness and that you must always be 'invincible' to be safe or valued. This can lead to a certain emotional rigidity in adulthood, where you find it difficult to ask for help or admit when you are overwhelmed. The drive to be independent is often a double-edged sword—it is the engine of your great achievements, but it can also be the wall that keeps you from experiencing the deep, nourishing power of inter-dependence and shared burdens with loved ones.",
+                    "cn": "你的性格底色在很大程度上受到早期家庭环境的塑造。在童年或青少年时期，你可能就被赋予了超越同龄人的期望，或者因为家庭中的某些变动，你被迫提前结束了依赖期，学会了独立担责。这种经历培养了你极强的自我保护能力和竞争意识，但也可能让你在潜意识里认为“示弱是危险的”，从而在成年后的生活和工作中总是表现得过于紧绷。那种“凡事必须靠自己”的信念虽然成就了你如今的独立，但也可能让你在寻求支持和建立深度依赖关系时感到某种心理障碍。"
+                },
+                "suggestions": {
+                    "en": "While your pioneering spirit is your greatest asset, your path to true greatness lies in the cultivation of 'the power of the soft.' Learning the art of collaboration and genuine listening will unlock sectors of success that pure willpower alone cannot reach. It is highly recommended that you practice the skill of empathy—try to understand the emotional landscape and motivations of your team members or partners, rather than just focusing on the tactical execution of the mission. You will find that when you grant others your full trust and empower them, your influence actually expands rather than diminishes. Additionally, be mindful of your inherent defensive mechanisms; not every dissenting opinion is an attack on your authority, but rather an opportunity for refinement. Take intentional 'white space' time to disconnect from your goals and appreciate life's subtle beauties. Learning to slow down and breathe will not only improve your health but will also provide the clarity needed to conquer even larger frontiers in the long run.",
+                    "cn": "虽然你的个人开创力无与伦比，但在长期的职业与生活旅程中，学会“柔软的力量”将是你进阶的关键。建议你练习倾听的艺术，尝试去理解团队成员在情感层面的诉求，而不只是盯着目标的达成。你会发现，当你学会适度放权并给予他人充分的信任时，你的事业版图反而能得到更广阔的拓展。同时，也要注意控制自己的防御心理，不要把所有的不同意见都看作是对你权威的挑战。给自己留出一些“空白”的时间，去感受生活中的细微美好，而不是永远紧绷着弦奔跑在通往下一个目标的赛道上。"
+                },
+                "loveStrategy": {
+                    "en": "In the realm of romance, a Life Path 1 individual is typically drawn to strong, capable partners who possess an independent spirit and a clear sense of self. You do not seek someone who will merely revolve around you, but rather a soulmate who can stand as your equal—a partner with whom you can build an empire or conquer a peak. You express love with directness and passion; once you have identified your chosen partner, you pursue the relationship with the same intensity you bring to your career. However, your innate need for dominance can cause the power balance in a relationship to tilt uncomfortably. Your best matching strategy is to seek someone who respects your drive but also possesses the gentle wisdom to remind you when to switch off 'CEO mode.' The key to a fulfilling relationship for you is learning to lower your guard in the sanctuary of intimacy. Allowing your partner to see the vulnerable, sensitive parts of your soul that you hide from the rest of the world is not a defeat; it is the ultimate act of courage and the only way to experience true union.",
+                    "cn": "在情感世界里，1号人通常会被那些同样强大、优秀且拥有独立人格的人所吸引。你不需要一个完全依附于你的伴侣，而是一个可以并肩作战、在顶峰见面的灵魂伙伴。你在恋爱中表现得非常直接和热烈，一旦确认目标就会全力以赴，不屑于玩虚伪的暧昧游戏。然而，由于你骨子里的主导欲，关系中的权力天平有时会发生倾斜。最好的配对策略是寻找那些既能欣赏你的才干，又能通过温柔的方式提醒你切换掉“工作霸总模式”的人。建立感情的关键在于学会在亲密关系中放下防御，允许对方看到你内心深处那块柔软、也需要被呵护的领地。"
+                }
+            },
+            "2": {
+                "number": 2,
+                "name": {
+                    "en": "The Diplomat",
+                    "cn": "协调者"
+                },
+                "element": {
+                    "en": "Water",
+                    "cn": "水"
+                },
+                "color": "orange",
+                "description": {
+                    "en": "Cooperative, diplomatic, harmony-seeking.",
+                    "cn": "善于合作、处事圆融、追求和谐。是优秀的团队协作伙伴和冲突解决者。"
+                },
+                "traits": {
+                    "en": [
+                        "Cooperative",
+                        "Sensitive",
+                        "Patient"
+                    ],
+                    "cn": [
+                        "团队协作",
+                        "心思缜密",
+                        "耐心"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Indecisive",
+                        "Over-sensitive"
+                    ],
+                    "cn": [
+                        "犹豫不决",
+                        "过于敏感"
+                    ]
+                },
+                "impression": {
+                    "en": "The Diplomat exudes a soft, fluid energy that is both welcoming and subtly profound. When you enter a social space, your modest, friendly, and approachable demeanor immediately lowers the defenses of those around you. You are perceived as a deeply nuanced and sensitive listener, someone who is acutely aware of the subtle shifts in the emotional atmosphere of a group. First impressions of you often characterize you as the ultimate team player and peacemaker—the person others instinctively turn to when a conflict arises. Your lack of aggression and your quiet grace are your most distinctive social charms, making you an oasis of calm in a chaotic world. However, this extreme adaptability can sometimes lead others to mistake your kindness for a lack of personal conviction. You may sometimes be seen as a 'background figure' whose contributions, though vital, are so seamless that they go unnoticed. People feel safe and seen in your presence, but they may also feel a slight mystery about what lies beneath your tranquil surface.",
+                    "cn": "协调者散发出一种温润如水的气息。当你进入一个社交场合，你那种谦逊、友好且平易近人的气质往往能迅速化解他人的戒心。在众人眼中，你是一个极其细腻且感性的倾听者，总是能察觉到空气中细微的情绪波动。你给人的第一印象通常是极其可靠的合作伙伴和调停者，大家遇到冲突时往往会第一时间想到你。那种不具攻击性、甚至有些内敛的温柔，是你最独特的社交魅力。然而，有时这种过度随和的表现也会让人误以为你缺乏立场，或者觉得你是一个容易被忽视的“背景人物”。"
+                },
+                "selfPursuit": {
+                    "en": "At the soul level, individuals with Life Path 2 yearn for ultimate harmony, balance, and meaningful heart-to-heart connections. Your primary life motivation is not found in solo achievements or the pursuit of individual glory, but in the intricate dance of human relationship and collaboration. You seek to create an environment where everyone feels heard and valued, acting as the 'emotional glue' that keeps a family or a team together. This innate ability to empathize and mediate is not just a skill but a calling; you feel a profound sense of purpose when you are supporting others or facilitating a peaceful resolution between opposing forces. You are pursuing a life of emotional richness and a deep sense of belonging. For you, true success is not measured by external accolades, but by the depth and quality of the bonds you have cultivated and the quiet pride of knowing you have been the steady force behind many great successes.",
+                    "cn": "2号人的内心深处渴求的是极致的和谐与平衡。你的人生动力源于与他人的连接和情感的交互，你追求的不是那种高处不胜寒的巅峰，而是那种被温暖关系包围的圆满感。你渴望在团队或家庭中扮演那个“黏合剂”的角色，通过自己的协调让一切井然有序、充满爱意。这种对他人的敏锐察觉和同理心，让你在合作中能发挥出无可替代的作用。你追求的是一种深度的归属感和被需要感，对你而言，人生的幸福莫过于在支持和成就他人的过程中，感受到自我存在的价值。"
+                },
+                "familyInfluence": {
+                    "en": "Your extraordinary sensitivity to interpersonal dynamics can often be traced back to a childhood environment that necessitated a high degree of emotional awareness. You may have grown up in a household where you had to be exceptionally mindful of a caregiver's moods, or perhaps you were cast in the role of the family mediator to maintain a sense of safety. This early training in 'emotional warning systems' has endowed you with exceptional emotional intelligence in adulthood. However, it can also manifest as a subconscious habit of people-pleasing or a tendency to suppress your own needs in order to maintain a facade of peace. Your early experiences taught you the delicate art of balancing needs, but they may have also left you with a deep-seated anxiety regarding direct confrontation. Understanding that the conflicts of your youth were not your fault is a crucial step in moving from a reactive state of peacemaking to a proactive state of healthy, assertive relationship-building.",
+                    "cn": "你那极高的人际敏感度往往可以追溯到早期的成长环境。在童年时期，你可能身处一个需要高度关注照料者情绪的环境中，或者为了在家庭冲突中寻求生存空间，你不得不学会观察入微、见微知著。这种“预警机制”在成年后转化为了卓越的情商，但也可能让你在潜意识里过度讨好他人，甚至为了维持表面的和平而习惯性地牺牲自己的需求。你早期的经历教会了你如何平衡关系，但也可能让你在面对直接冲突时感到异常的焦虑和退缩。"
+                },
+                "suggestions": {
+                    "en": "As a natural-born pacifist and supporter, your primary life lesson is the development of a 'firm and resilient self.' While your ability to care for others is a beautiful gift, you must learn to offer yourself the same degree of focus and nurturing you give to the world. It is essential that you practice setting clear boundaries and expressing your own opinions and needs with clarity and conviction, rather than always deferring to the majority. Learn that conflict, when handled with integrity, is actually the path to a deeper and more authentic harmony. Try to resist the urge to over-analyze every social interaction or project hidden meanings onto the neutral actions of others. Building a personal system of achievement that is independent of external validation will give you the inner strength you need to stand tall in your own right, transforming you from a background supporter into a respected partner who leads through quiet wisdom and emotional depth.",
+                    "cn": "作为天生的和平主义者，你最需要修炼的是“坚定的自我”。建议你在学习照顾他人的同时，也给予自己同等的、甚至更多的关注。学会清晰地表达自己的观点和界限，而不是永远以他人的意愿为先。练习在冲突面前不逃避，你会发现，建立在真诚沟通基础上的和谐才更加牢靠。此外，也要警惕自己的过度敏感，不要过分揣测他人的无心之举。建立属于自己的成就感体系，而不仅仅把自我价值建立在别人的认可之上，这将赋予你更强大的内在力量。"
+                },
+                "loveStrategy": {
+                    "en": "In the world of relationships, Life Path 2 individuals are the quintessential romantics and devoted partners. You view intimacy as the cornerstone of a meaningful life, and once you commit, you are incredibly gentle, attentive, and loyal. You crave a partnership that feels like a shared sanctuary—a deep, almost symbiotic connection where small gestures of affection carry immense weight. However, your extreme sensitivity to being ignored or met with emotional distance can make you prone to bouts of insecurity and doubt. The ideal partner for you is someone who is emotionally expressive, values deep conversation, and possesses enough empathy to see through your quiet reserve. Your strategy for lasting love should involve first learning to love and validate yourself independently; when you enter a relationship from a place of self-worth rather than a need for rescue, your natural nurturing abilities can flourish without the burden of constant worry. Real love for you is about shared vulnerability and the mutual creation of a peaceful, loving world.",
+                    "cn": "在情感世界里，2号人是无可救药的浪漫主义者和奉献者。你将亲密关系视为生命的重中之重，一旦投入就会表现得极度温柔、体贴且忠诚。你追求的是一种共生般的情感联结，一个小小的暖心举动就能让你感动许久。然而，你对“被忽视”和“冷暴力”的敏感度极高，很容易在关系中因为对方的一点疏忽而陷入自我怀疑。理想的伴侣应该是那种情感表达丰富、能够提供极高情绪价值且能看穿你逞强的人。你的配对攻略在于：先学会爱自己、肯定自己，这样你在关系中才会有更多的底气，而不是总在患得患失中寻求安全感。"
+                }
+            },
+            "3": {
+                "number": 3,
+                "name": {
+                    "en": "The Creative",
+                    "cn": "创意家"
+                },
+                "element": {
+                    "en": "Air",
+                    "cn": "风"
+                },
+                "color": "yellow",
+                "description": {
+                    "en": "Expressive, creative, socially engaging.",
+                    "cn": "表达力强、富有创意、擅长社交。在沟通、公关和创意策划方面表现出色。"
+                },
+                "traits": {
+                    "en": [
+                        "Creative",
+                        "Expressive",
+                        "Charismatic"
+                    ],
+                    "cn": [
+                        "创造力",
+                        "表达力",
+                        "魅力"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Scattered",
+                        "Superficial"
+                    ],
+                    "cn": [
+                        "精力分散",
+                        "流于表面"
+                    ]
+                },
+                "impression": {
+                    "en": "The Creative makes a first impression that is kaleidoscopic, vibrant, and bursting with life. When you walk into a social gathering, your sparkling energy, wit, and sense of joy have the power to instantly light up the room. You are a natural-born communicator—whether through your words, your expressive gestures, or your unique sense of style, you are always broadcasting a message of optimism and curiosity. To others, you appear as someone who is deeply charming, unconventional, and endlessly creative, possessing an almost magical ability to find intrigue and humor in the most mundane aspects of daily life. Your enthusiasm is contagious, making people feel lighter and more hopeful in your presence. However, this tendency to always 'keep things bright' can sometimes lead others to perceive you as somewhat frivolous, or as someone who struggles with weightier, more serious responsibilities. People see you as a 'Peter Pan' figure who is eternally young at heart, which is a great magnet for friendship but can be a challenge when you want to be taken seriously as a leader or an expert.",
+                    "cn": "创意家给人的第一印象通常是彩虹般的、充满生命力的。当你步入社交场合，那种灵动、俏皮且极具感染力的气息往往能瞬间点亮整个屋子。你天生就是一个表达者，无论通过言语、神情还是独特的穿搭，都在向外界传递一种积极向上的信号。在众人眼中，你是一个风趣幽默、不拘一格且非常有创意的人，似乎总能从平凡的生活中挖掘出令人惊喜的趣点。你的乐观能让周围的人感到轻松，但这种总是“保持开心”的倾向，有时也会让人觉得你略显肤浅，或者认为你是一个难以承担厚重之任的、永远长不大的孩子。"
+                },
+                "selfPursuit": {
+                    "en": "The soul of a Life Path 3 is defined by the profound need for self-expression. Your life's journey is essentially about taking the infinite fountain of ideas, colors, and melodies within your mind and projecting them into the physical world. You crave to be seen, heard, and understood, and more importantly, you seek to bring joy, inspiration, and a sense of wonder to others through your creative output. This pursuit keeps you perpetually curious about the world, like a child in a vast playground of possibilities. You are driven by an authentic need to live an 'inspired' life, where every day is a canvas for a new discovery. For you, the ultimate meaning of life is not a arduous climb toward a fixed goal, but the vibrant, self-expressive act of creation itself. You strive to be the artist of your own existence, showing the world that life can be a masterpiece of creativity and joy if one only has the courage to express their true self without fear of judgment.",
+                    "cn": "3号人的灵魂深处刻着“自我表达”四个大字。你的人生追求就是要把内心深处那取之不尽的奇思妙想，通过某种载体——无论是艺术、文字、沟通还是生活方式——投射到现实世界中。你极度渴望被看见、被听见、被理解，渴望通过你的创意带给他人快乐和启发。这种追求让你永远保持着对世界的孩子般的好奇心，也让你拥有极强的随机应变能力。对你而言，人生不应该是一场苦行，而应该是一个巨大的舞台，或者是充满无限可能的调色盘，而你就是那个挥洒自如的艺术家。"
+                },
+                "familyInfluence": {
+                    "en": "Your explosive need for expression is often deeply connected to your early family environment. Perhaps as a child, you were actively encouraged to perform or display your talents, acting as the one who brought laughter and light to family gatherings. Alternatively, you may have discovered that the only way to get the attention of busy parents among siblings was to express yourself through bold creativity or unique behaviors. This early experience sharpened your social instincts and performative talents, but it may have also instilled a subconscious dependency on external validation and 'applause.' You learned early on how to use wit and talent as a social passport, which has enabled your success, but it can also make you fearful of showing the world the quieter, more pensive, or 'ordinary' parts of your personality. Your growth lies in understanding that you are valuable even when you are not performing, and that your internal creative flame burns just as brightly in the dark of solitude as it does under the spotlight of public acclaim.",
+                    "cn": "你那喷薄而出的表达欲往往与早期的家庭培养环境息息相关。或许在童年时期，你就被鼓励展示才智，甚至是在大人的聚会上扮演那个带给大家欢笑的角色；又或者，你发现只有通过展现惊人的创意或独特的表现，才能在兄弟姐妹中获得父母的关注。这种经历磨练了你的社交直觉和表演天赋，但也可能让你在潜意识里对“关注度”产生某种程度的依赖。你早期学到了如何用幽默和才华作为社交通行证，但这有时也会让你害怕展示内心深处那个偶尔忧郁、不那么“闪闪发光”的真实侧面。"
+                },
+                "suggestions": {
+                    "en": "For someone as naturally multi-talented as you, the primary life lesson is the art of 'focus.' Your greatest challenge is to resist the allure of the 'new' and the 'shiny' in favor of the 'deep' and the 'substantial.' It is highly recommended that you practice the discipline of mastery in one or two chosen fields, rather than becoming a 'jack of all trades and master of none.' Learn to sit with the boredom and isolation that often accompany the hard work of creative production—this discipline will turn your brilliant ideas into reality. Additionally, you must learn to embrace your shadow side; life doesn't always have to be a performance or an upbeat show. Allow yourself to feel and express negative emotions or pensive moods—this will give your creative work a depth and gravitas that pure joy cannot achieve. In your relationships, practice deep, serious, and vulnerable dialogue rather than always using humor as a shield; this will help you build a social support system that has real substance and staying power.",
+                    "cn": "天生多才多艺的你，最需要面对的课题是“聚焦”。建议你尝试在一个领域深耕，而不是永远被下一个新鲜感所吸引，避免陷入“样样通样样松”的怪圈。学习与枯燥、孤独的创作/工作过程共处，培养长期的自律能力，这将让你那些惊艳的创意真正落地生根。同时，也要学会接纳自己的负面情绪，明白生活不一定非要时刻精彩，允许自己停下来休息。在人际交往中，练习进行深度的、甚至是严肃的对谈，而不只是用笑话带过所有沉重的话题，这会帮你建立更有厚度的社交系统。"
+                },
+                "loveStrategy": {
+                    "en": "In the realm of romance, Life Path 3 individuals need high-frequency stimulation and 'fireworks.' You struggle with relationships that feel stagnant, routine, or emotionally dull; you need a partner who can truly share in your sense of wonder and adventure. In love, you are the ultimate romantic, constantly dreaming up ways to surprise and delight your partner, making the relationship feel like an ongoing celebration. However, your strong need for positive feedback means that if your partner is reserved or critical, you can quickly spiral into self-doubt. Your best matching strategy is to find someone who deeply appreciates your vibrant spirit but can also act as the grounded, stabilizing presence you sometimes lack—someone who can hold the thread of your wilder flights of fancy and keep you connected to reality. A relationship that offers both intellectual playfulness and emotional stability is where you will truly flourish. Remember that the spark of true connection is not just in the laughter you share, but in the courage to be vulnerably yourself when the laughter stops.",
+                    "cn": "在情感世界里，3号人是需要被高频刺激、需要“火花”的类型。你无法忍受死气沉沉、枯燥重复的相处模式，你需要一个能陪你折腾、能接住你所有梗的伙伴。在恋爱中，你像个充满了浪漫色彩的孩子，总是会制造各种意外的惊喜，让感情生活充满趣味。然而，由于你对情绪反馈的高度依赖，一旦对方表现得冷淡，你就会感到极大的失落。最好的配对攻略是：寻找一个既能欣赏你的灵动，又能像个厚道的长者一样包容你偶尔的任性和三分钟热度，并能拉住你那些天马行空的幻想的人。建立在灵魂共鸣基础上的趣味，才是你这段关系的保鲜剂。"
+                }
+            },
+            "4": {
+                "number": 4,
+                "name": {
+                    "en": "The Builder",
+                    "cn": "实干家"
+                },
+                "element": {
+                    "en": "Earth",
+                    "cn": "土"
+                },
+                "color": "green",
+                "description": {
+                    "en": "Practical, organized, reliable.",
+                    "cn": "务实稳重、组织力强、值得信赖。适合流程化管理和需要高度责任感的工作。"
+                },
+                "traits": {
+                    "en": [
+                        "Practical",
+                        "Organized",
+                        "Reliable"
+                    ],
+                    "cn": [
+                        "务实",
+                        "严谨",
+                        "可靠"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Rigid",
+                        "Stubborn"
+                    ],
+                    "cn": [
+                        "固执僵化",
+                        "变通不足"
+                    ]
+                },
+                "impression": {
+                    "en": "The Builder projects an aura of immense stability, reliability, and no-nonsense professionalism. When you enter a professional or personal setting, others immediately sense that you are the 'anchor' in the storm—someone who is deeply grounded in reality and remarkably organized. To your colleagues, you are the person who has already thought through the logistics, the deadlines, and the potential pitfalls of any project. Your straightforward communication and orderly appearance suggest a person of high discipline and unwavering integrity. Others perceive you as being exceptionally trustworthy and 'concrete'; you are the one people turn to when they need a difficult task completed with absolute precision. However, this intense focus on structure and detail can sometimes cause others to see you as being overly rigid, serious, or perhaps even resistant to creative risk. You give off the impression of being the steady, guiding hand that keeps the wheels of progress turning, even if you are not the loudest voice in the room. Your social signature is one of competence, tradition, and an ironclad sense of duty.",
+                    "cn": "实干家通常给人一种极其稳重、甚至有些严肃的初次印象。无论是在职业穿着还是在沟通方式上，你都显示出一种有条不紊、注重细节的严谨特质。在同事和上级眼中，你就是那个永远值得信赖、永远能按时保质完成任务的“稳压器”。你散发出的那种务实感和纪律感，让周围人感到非常安心，觉得只要你在场，事情就绝不会偏离轨道。然而，这种过度的严谨有时也会让人觉得你略显刻板、不够灵活，甚至可能被误认为是一个缺乏生活情趣、过于强调规则和程序的“刚性人物”。"
+                },
+                "selfPursuit": {
+                    "en": "At the soul level, a Life Path 4 individual is driven by a profound need to build something of lasting value, substance, and order. You are not interested in the fleeting or the superficial; you crave the satisfaction of seeing a project grow from a solid foundation into a monumental success through your own hard work and perseverance. Your pursuit is defined by the quest for security—not just for yourself, but for your loved ones and your community. You find meaning in the creation of systems, structures, and traditions that provide a sense of place and purpose in an often chaotic world. This pursuit manifests as a tireless dedication to mastery and a deep-seated belief in the nobility of honest labor. For you, the ultimate success is a life built on a bedrock of integrity, where you can look back and see a clear, tangible legacy of your efforts. You seek a life of absolute clarity, where the rules of engagement are known and the rewards for one's diligence are predictable and just.",
+                    "cn": "4号人的灵魂深处渴求的是扎实的基础和绝对的秩序。你的人生价值体现在构建某种持久的、有实际落地价值的东西——无论是稳固的职业生涯、温馨美满的家庭，还是一个逻辑严密的思维体系。你崇尚脚踏实地的努力，坚信一分耕耘一分收获的古老智慧。对你而言，人生不应该充满了虚无缥缈的幻想，而应该是通过一步一个脚印的坚实积累，最终打造出一座属于自己的、不可撼动的坚固城堡。你追求的是一种来自掌控感和稳定性的深度足感。"
+                },
+                "familyInfluence": {
+                    "en": "Your deep-seated need for structure and security is often a direct reflection of your early home life. Perhaps you grew up in an environment where tradition, hard work, and clear boundaries were highly prioritized, teaching you early on that success is the result of disciplined effort. Conversely, you may have experienced a lack of stability in your youth, which instilled in you an almost frantic need to create the order and safety you once lacked. This early environment shaped you into a natural protector and provider, but it may have also left you with a subconscious fear of change and a tendency to over-prepare for any possible crisis. You learned that life is a series of responsibilities to be managed, which has made you incredibly resilient, but it can also make it difficult for you to truly relax or find joy in the spontaneous. Your path involves realizing that while the structures you build are vital, your internal worth is not solely dependent on the external security you provide.",
+                    "cn": "你那种对稳定性和安全感的极致追求，往往源于早期家庭环境中对责任、传统和规则的强调。在成长过程中，你可能生活在一个家教森严、或者极其注重辛勤劳作的家庭里。你从小就明白，生活并非理所当然，需要通过不断的计划和执行来维持现状。这种经历塑造了你坚韧不拔、抗压性极强的品格，但也可能让你在潜意识里对“变化”和“风险”产生过度的抵触。你早期学到的生活逻辑是关于如何生存和建设，而非如何冒险和享受。"
+                },
+                "suggestions": {
+                    "en": "While your pragmatism is your greatest strength, your growth lies in the cultivation of 'flexibility and vision.' You are highly encouraged to practice the art of 'thinking outside the box'—allow yourself the freedom to entertain unconventional ideas or creative approaches that don't immediately fit into a traditional framework. Learning to delegate and trust in the capabilities of others will prevent you from becoming overwhelmed by the minute details of your work. It is also important that you make time for activities that have no 'practical' purpose other than pure pleasure; this will help to balance your intensely logical mind with your emotional self. In leadership roles, focus on being a motivator through inspiration rather than just through the enforcement of procedures. By learning to embrace the occasional chaos of life with grace and humor, you will find that your carefully constructed world becomes even more resilient and dynamic.",
+                    "cn": "虽然你的务实是你立足社会的基石，但学会“变通与柔韧”将是你人生下半场的必修课。建议你尝试在严密的计划之外留出一些弹性的空间，去接纳那些突如其来的变化，甚至是看似荒唐的创意。多去接触一些感性的、艺术的领域，用以平衡你那极度理性的大脑。在职场中，练习从战略大局出发，而不只是盯着细枝末节的精准。你会发现，当你学会灵活转身并拥抱不确定性时，你所建设的人生版图反而会因为有了韧性而变得更加经得起风雨洗礼。"
+                },
+                "loveStrategy": {
+                    "en": "In the realm of relationships, Life Path 4 individuals are the most loyal and steadfast of partners. You do not enter into romance lightly; you look for someone who shares your values of commitment, family, and long-term stability. You express your love through tangible acts of service and by providing a dependable presence—you are the partner who will always show up and always follow through on a promise. However, your tendency to approach love with 'management logic' can sometimes leave your partner feeling that the relationship lacks romance or emotional spontaneity. Your best strategy is to find a partner who values your reliability but can also gently nudge you out of your comfort zone and into more lighthearted territory. Learn to express your emotions through words as well as actions; letting your partner see that you are vulnerable is what will turn a stable partnership into a deep, soulful connection. Remember that a home is built not just with stone and timber, but with laughter and open-hearted vulnerability.",
+                    "cn": "在情感世界里，4号人寻求的是一种绝对的忠诚和可预期的安全感。你表达爱意的方式往往不是浪漫的甜言蜜语，而是实实在在的行动——比如为你修好坏掉的电器，或者一份详尽的家庭未来理财计划。你会被那些踏实、有责任感且能和你保持步调一致的伴侣吸引。然而，你的固执和对规则的坚持有时会让亲密关系陷入僵局。最好的配对攻略是：寻找一个能欣赏你的可靠，但也由于其自身的灵活性而能带你走出思维死胡同的人。学会用言语表达内心的情感需求，明白亲密关系需要温度而非仅仅是纪律。"
+                }
+            },
+            "5": {
+                "number": 5,
+                "name": {
+                    "en": "The Adventurer",
+                    "cn": "自由者"
+                },
+                "element": {
+                    "en": "Air",
+                    "cn": "风"
+                },
+                "color": "turquoise",
+                "description": {
+                    "en": "Versatile, adaptable, dynamic.",
+                    "cn": "多才多艺、适应力极强、充满动力。擅长处理变化，适合销售及市场拓展。"
+                },
+                "traits": {
+                    "en": [
+                        "Adventurous",
+                        "Versatile",
+                        "Progressive"
+                    ],
+                    "cn": [
+                        "敢于冒险",
+                        "灵活多样",
+                        "进取心"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Restless",
+                        "Impulsive"
+                    ],
+                    "cn": [
+                        "心浮气躁",
+                        "行事冲动"
+                    ]
+                },
+                "impression": {
+                    "en": "The Free Spirit radiates a magnetic, electrified energy that is both exhilarating and slightly unpredictable. When you enter a social environment, you bring with you a sense of dynamic movement and an insatiable curiosity about everything and everyone. Others perceive you as being remarkably versatile, witty, and 'worldly'—someone who has experienced life in a way most people only dream of. You appear as the quintessential adventurer, the person with the most interesting stories and a daring perspective that challenges the status quo. Your quick wit and high energy make you an incredibly engaging conversationalist, and people are naturally drawn to your 'live for the moment' philosophy. However, this intense need for variety and stimulation can sometimes lead others to see you as being somewhat scattered, impulsive, or even unreliable. You give off the impression of being a person who is constantly 'on the move,' making you a fascinating companion but a difficult person to pin down for serious, long-term commitments. Your social signature is one of freedom, versatility, and a thirst for experimental living.",
+                    "cn": "自由者散发出一种极具磁性的、甚至有些野性的魅力。当你进入一个人群，那种不安于现状、随时准备出发的动能往往能瞬间感染他人。你给人的第一印象通常是极其活泼、多才多艺且见多识广的，你似乎总是有说不完的奇遇和独特的见解，让人觉得你是一个生活在“快车道”上的人。你这种追求自由的气息极大地吸引着那些生活乏味、渴望改变的人。但有时，这种过度的活跃也会让人觉得你有些心浮气躁、缺乏定力，是一个难以被真正“捕获”或“掌控”的自由灵魂。"
+                },
+                "selfPursuit": {
+                    "en": "At the core of a Life Path 5 individual is a relentless pursuit of freedom, variety, and the full spectrum of human experience. You are driven by a profound and authentic need to explore the world in all its chaotic beauty, refusing to be bound by the chains of routine, dogma, or societal expectations. Your pursuit is not about amassing material goods, but about amassing moments of discovery, growth, and sensory delight. You seek a life that is as broad as it is deep—going to new places, meeting diverse groups of people, and constantly challenging your own intellectual and emotional boundaries. This intense curiosity keeps your mind sharp and your heart young, making you a bridge between different worlds and ideas. For you, the ultimate meaning of life is found in total autonomy and the ability to pivot your direction at a moment's notice. You strive to be the master of your own senses, experiencing the world in a way that is raw, authentic, and completely unmediated by the fears of others.",
+                    "cn": "5号人的内心动力源于对自由的极致渴望和对生命多样性的无限好奇。你拒绝任何形式的束缚、教条和沉闷，无论是单调的工作还是枯燥的一成不变。你的灵魂渴求的是不断的感官体验、不断的知识更新和不断的自我挑战。对你而言，人生的深度体现在广度之中——去不同的地方，见不同的人，体验不同的文化。你始终在追求一种能随心所欲改变方向的权利，一种在不断变动和冒险中寻找自我平衡的艺术，你渴望活得轰轰烈烈且自由自在。"
+                },
+                "familyInfluence": {
+                    "en": "Your insatiable need for freedom and change is often deeply rooted in the circumstances of your early family life. You may have grown up in an environment where change was constant—perhaps through frequent moves or shifts in family dynamics—which taught you early on that the only constant in life is change itself. Alternatively, you may have experienced an overly restrictive childhood where your natural curiosity was suppressed, leading to a powerful 'rebound' effect in adulthood where you now fiercely guard your independence. These early experiences endowed you with an incredible ability to adapt and survive in any situation, but they may have also left you with a deep-seated fear of being 'trapped' or smothered by responsibility. You learned that security is found in your own agility rather than in any external structure. Your journey involves realizing that true freedom is not just about avoiding restrictions, but about having the discipline to choose a direction and stick with it until you achieve a meaningful result.",
+                    "cn": "你那种对自由的狂热追求，往往与早期的家庭环境背景深深地联系在一起。或许在童年时期，你经历了频繁的搬迁、学校变动或家庭成员的离合，这让你被迫学会了快速适应环境的能力；又或者，你曾生活在一个极其压抑、受限、充满条框的环境中，导致你成年后爆发出了极强的心理突围意识。那种“不稳定”的早期常态已经成为了你性格的一部分，让你只有在变动中才会感到舒适。这种经历赋予了你惊人的适应力，但也可能让你在需要长期坚守某个承诺时，产生一种近乎本能的逃避欲望。"
+                },
+                "suggestions": {
+                    "en": "While your adventurous spirit is your greatest asset, your path to lasting success lies in the cultivation of 'focused discipline.' For someone as multi-talented and energetic as you, the greatest challenge is to learn how to focus your considerable powers on a single, meaningful goal rather than scattering your energy across too many interests. You are highly encouraged to practice the art of 'seeing things through'—cultivating the stamina to endure the inevitable plateaus and routine aspects of any significant achievement. Learning to slow down and practice deep listening with others will enrich your relationships and provide you with insights that surface-level excitement cannot offer. It is also important that you find ways to ground your physical body through regular exercise or connection with nature, which will help to stabilize your often restless mind. By using your freedom as a platform for purpose rather than just as an escape from boredom, you will find that your life becomes not just vibrant, but deeply impactful.",
+                    "cn": "对于天生热爱自由的你，人生进阶的必修课是“有目的的聚焦”。建议你练习将你那惊人的天赋和能量聚焦在真正核心的目标上，而不是在琐碎的短期兴奋中耗尽精力。培养一定的枯燥耐受力，学会去经历事物从量变到质变的那个漫长而平淡的“高原期”，因为真正的成就往往发生在坚持过后的成功转角。在社交中，也要练习放慢节奏，去倾听他人的深层需求，而非仅仅追求表面的快感。你会发现，建立在自律基础上的自由，远比随波逐流的新鲜感要厚重且持久得多。"
+                },
+                "loveStrategy": {
+                    "en": "In the realm of romance, a Life Path 5 individual is looking for a partner in adventure—someone who is as independent, curious, and freedom-loving as they are. You crave a relationship that feels like a constant expansion rather than a safe haven; you need a partner who will challenge you and give you the immense mental and physical space you require. You express love through shared excitement and high-level intellectual exchange, but you can be easily scared off by partners who display clinginess, jealousy, or a need for rigid predictability. Your best strategy for lasting love is to find someone who has a rich life of their own and who sees commitment not as a cage but as a shared journey toward mutual growth. Learn that emotional depth and stability do not have to mean boredom; by committing to the internal 'adventure' of deep intimacy, you will find a type of freedom and satisfaction that no external change can provide.",
+                    "cn": "在情感世界里，5号人是一阵抓不住的清风。你寻找的是一个不仅能陪你疯、陪你探索，还能在精神层面给你留出巨大私密空间的伴侣。你非常害怕那种充斥着掌控欲、猜忌和琐碎日常的恋爱模式，一旦感到被情感勒索，你的第一本能就是原地蒸发。最好的配对攻略是：寻找一个同样热爱探索、独立自主，甚至在某些灵魂领域比你更博学多才的人，让感情建立在“共同成长”和“彼此独立”的双重基石之上。学会去理解稳定的承诺并不等同于平庸，这才是让自由灵魂安放的真正良药。"
+                }
+            },
+            "6": {
+                "number": 6,
+                "name": {
+                    "en": "The Guardian",
+                    "cn": "奉献者"
+                },
+                "element": {
+                    "en": "Earth",
+                    "cn": "土"
+                },
+                "color": "blue",
+                "description": {
+                    "en": "Responsible, nurturing, supportive.",
+                    "cn": "责任感强、善于关怀、乐于支持。是团队中可靠的后盾，擅长培养新人。"
+                },
+                "traits": {
+                    "en": [
+                        "Nurturing",
+                        "Responsible",
+                        "Protective"
+                    ],
+                    "cn": [
+                        "培养人才",
+                        "高度负责",
+                        "守护精神"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Intrusive",
+                        "Perfectionist"
+                    ],
+                    "cn": [
+                        "干涉过多",
+                        "完美主义"
+                    ]
+                },
+                "impression": {
+                    "en": "The Nurturer radiates a warm, comforting, and deeply stable energy that people find instantly soothing. When you enter a social setting, your presence often acts as the 'heart' of the group, broadcasting a natural sense of responsibility, grace, and parental care. Others perceive you as being exceptionally trustworthy, aesthetically refined, and deeply compassionate—the kind of person who naturally knows how to make everyone feel welcomed and cared for. You appear as the quintessential home-builder and community leader, someone whose primary focus is the well-being and harmony of those around them. Your refined taste and appreciation for beauty often manifest in your appearance and your surroundings, suggesting a person of high standards and emotional depth. However, this intense focus on the needs of others can sometimes cause people to see you as being overly meddlesome or as someone who struggles with personal boundaries. People instinctively turn to you for advice and comfort, but they may also feel a slight pressure to live up to your high ideals of harmony and perfection. Your social signature is one of love, responsibility, and an unwavering commitment to beauty and service.",
+                    "cn": "奉献者散发出一种温厚如初、充满磁性的天然疗愈感。当你出现在社交场合，那种发自内心的责任感和对他人的关怀往往能让周围人感到极大的安心。你给人的第一印象通常是非常热心、贤惠（或稳重）且极其顾家的。人们总是不自觉地想向你倾诉烦恼，因为你看起来就像那个能解决所有生活难题、包容所有复杂情绪的避风港。那种优雅、和谐且追求美感的气质是你行走社交圈的黄金名片。然而，这种过度的热忱有时也会让人觉得你干涉过多，或者认为你是一个“为他人操碎了心”的完美主义者。"
+                },
+                "selfPursuit": {
+                    "en": "At the soul level, a Life Path 6 individual is driven by a profound pursuit of harmony, justice, and the betterment of their community and family. You are motivated by a deep and authentic need to be of service, finding your greatest fulfillment in the act of nurturing others and creating environments of extreme beauty and emotional safety. Your pursuit is about more than just personal success; it is about establishing a legacy of love and stability that will ripple out through your family and your wider social circles. You seek to be the protector of the vulnerable and the architect of peace, often placing the needs of the collective far above your own individual desires. This intense sense of responsibility keeps you dedicated to excellence in all your roles—whether as a parent, a partner, or a professional. For you, the ultimate meaning of life is found in the depth of your emotional connections and the pride of knowing you have made the world a more loving and beautiful place through your tireless devotion and sacrificial care.",
+                    "cn": "6号人的内心深处追求的是一种极致的社会和谐与家庭美满。你的人生价值高度体现在对他人的无私服务，以及对家庭、团队美学与情感连接的建设中。你极度渴望被深度需要，渴望看到周围的人因为你的存在和照料而生活得更加舒心、体面。你追求的是一种由爱驱动的凝聚力，一种在培育、照料他人的过程中实现的自我境界升华。对你而言，人生的巅峰不在于领奖台，而在于创造一个充满温度、充满美感且能够持续运转的、微型而和谐的幸福宇宙。"
+                },
+                "familyInfluence": {
+                    "en": "Your extraordinary sense of duty and your natural nurturing abilities were likely forged in the crucible of your early family environment. You may have grown up in a household where you were required to take on significant responsibilities at a very young age—perhaps acting as a caregiver for younger siblings or as an emotional mediator between parents. This early 'adultification' taught you that your value is intrinsically tied to your ability to care for and protect others, which has made you incredibly capable but may have also left you with a subconscious neglect of your own needs. You learned to find security in being the 'pillar' of the family, but this can manifest as a deep-seated anxiety whenever things are beyond your control. Your journey involves realizing that you are worthy of love and care even when you are not in the role of the provider, and that true service starts with a healthy and vibrant self-love that allows you to give from a place of abundance rather than sacrifice.",
+                    "cn": "你那种“先天下之忧而忧”的强烈责任感，往往源于早期家庭角色的过早“成人化”。在成长过程中，你可能由于某些特殊的家庭背景（如长子女身份或家庭特殊变故），过早地承担了照顾年幼弟妹、甚至是调解长辈矛盾的繁重角色。这种经历让你学会了极致的隐忍、包容与利他主义，但也可能让你在潜意识里错误地把“他人的幸福感”完全等同于“自己的责任感”。你早年那种“被迫被需要”的经历塑造了你如今天然的守护者人格，但也可能让你在成年后依然难以划清个体的心理边界。"
+                },
+                "suggestions": {
+                    "en": "While your devotion to others is your greatest gift, your primary life lesson is the development of 'self-care and healthy boundaries.' It is essential that you practice the art of 'saying no' and realizing that you are not responsible for fixing every problem or healing every person you meet. You are highly encouraged to delegate responsibilities and trust that others are capable of handling their own challenges and learning their own lessons. Make a conscious effort to invest in your own personal goals, hobbies, and physical health with the same intensity you bring to the care of others. Learning that it is okay to be imperfect and that the world will not fall apart if you take a day off is vital for your long-term well-being. By focusing on your own internal harmony first, you will find that your ability to support and inspire others actually becomes more powerful, sustainable, and joy-filled. True harmony in your world can only be achieved when you yourself are part of that peaceful and well-nurtured landscape.",
+                    "cn": "作为天生的守护神，你最需要面对的人生课题是“自我关怀”。建议你练习划定明确的界限，明白你并没有义务为全世界的不完美或他人的所有不幸负责。学会礼貌地拒绝那些透支你的不合理索求，转而将注意力投向自己的梦想、健康与个人成长。同时，也要警惕自己的完美主义倾向，特别是不要把这种对极致和谐的要求强加在爱人或子女身上。允许遗憾的发生，允许他人按照他们自己的节奏轨迹去成长。你会发现，当你学会爱自己、懂得松开紧握的掌控之手，你所珍视的关系反而会变得更加坦诚、自由且充满生机。"
+                },
+                "loveStrategy": {
+                    "en": "In the world of relationships, Life Path 6 individuals are the ultimate providers of emotional and physical security. You view love as a sacred duty and a lifelong commitment, expressing your affection through meticulous care and a tireless desire to improve your partner's life. You crave a partnership that feels like a stable, beautiful, and deeply harmonious union—the kind of love that provides the solid foundation for a traditional family home. However, your tendency to approach intimacy with a 'caregiver mindset' can sometimes lead to a dynamic where you are parenting your partner rather than being their equal. Your best strategy for lasting love is to find someone who deeply appreciates your nurturing nature but who is also strong enough to maintain their own identity and support you in return. Learn that vulnerability is a bridge to true connection; allowing your partner to see your weaknesses and taking the time to be cared for yourself will deepen the bond and prevent the resentment that often comes from over-giving. Real love for you is a balanced dance of mutual care and shared responsibility.",
+                    "cn": "在情感关系中，6号人是最为忠诚且最乐于自我牺牲的灵魂。你将亲密关系和家庭视为生命的终极乐园，一旦确立了长期目标，你就会倾尽所有去呵护对方，生活上的照顾几乎到了事无巨细的地步。然而，这种过度的“母/父爱式”付出，有时会演变成一种无形的心理负担，甚至让伴侣感到因窒息而窒息、或者滋生了对方的懒惰与依赖。最好的配对攻略是：寻找一个能敏锐察觉并由衷感激你的付出、且本身也具备强烈契诺精神的人。学会在爱人面前表现出你的柔软与各种脆弱，当你允许对方来反哺、照顾你时，这段感情才真正达到了灵魂的平衡。"
+                }
+            },
+            "7": {
+                "number": 7,
+                "name": {
+                    "en": "The Analyst",
+                    "cn": "智者"
+                },
+                "element": {
+                    "en": "Water",
+                    "cn": "水"
+                },
+                "color": "purple",
+                "description": {
+                    "en": "Analytical, introspective, wise.",
+                    "cn": "洞察力敏锐、擅长分析、独立思考。适合深度研究、战略规划或技术专家岗位。"
+                },
+                "traits": {
+                    "en": [
+                        "Analytical",
+                        "Wise",
+                        "Introspective"
+                    ],
+                    "cn": [
+                        "分析力",
+                        "睿智",
+                        "深度思考"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Isolating",
+                        "Skeptical"
+                    ],
+                    "cn": [
+                        "孤僻离群",
+                        "容易怀疑"
+                    ]
+                },
+                "impression": {
+                    "en": "The Seeker radiates a calm, intellectual, and deeply introspective energy that others find both intriguing and slightly mysterious. When you enter a social space, you don't demand attention; instead, your presence is marked by a quiet, observant grace that suggests a mind that is always working beneath the surface. Others perceive you as being remarkably Wise, stoic, and perhaps a bit detached—the kind of person who is more interested in the 'why' and 'how' of a situation than in superficial small talk. You appear as the quintessential philosopher or researcher, someone whose primary focus is the pursuit of Truth and the hidden mysteries of existence. Your precise language and pensive gaze suggest a person of high standards and profound intellectual depth. However, this intense focus on the internal world can sometimes cause people to see you as being overly aloof, critical, or even antisocial. People instinctively respect your knowledge and your quiet authority, but they may also feel a slight hesitation to approach you with emotional or trivial matters. Your social signature is one of depth, integrity, and an unshakeable commitment to wisdom.",
+                    "cn": "智者散发出一种深邃、内敛且略带神秘感的知性气息。当你出现在社交场合，你那种不露声色的观察力和淡淡的疏离感往往会让周围人觉得你深不可测。你给人的第一印象通常是冷静、睿智且极具洞察力的，人们普遍认为你是一个不屑于浅薄社交、更倾向于深度思考的精神贵族。那种“众人皆醉我独醒”的气质是你最鲜明的标签。然而，这种过度的冷峻有时也会让人觉得你孤傲离群、难以接近，或者认为你是一个总是带着怀疑眼光审视世界、缺乏情感温度的人。"
+                },
+                "selfPursuit": {
+                    "en": "At the soul level, a Life Path 7 individual is driven by a profound and authentic pursuit of truth, wisdom, and the hidden mysteries of existence. You are not interested in the surface-level appearances of the world; you crave the satisfaction of digging deep into the logic, science, or spirituality that underpins reality. Your pursuit is defined by the quest for absolute clarity and the mastery of the internal self. You seek to understand the 'first principles' of life, often spending long periods in solitude to refine your thoughts and process your vast intake of information. This intense intellectual focus manifests as a tireless dedication to learning and a deep-seated belief in the power of the refined mind. For you, the ultimate meaning of life is not found in material wealth or social acclaim, but in the quiet pride of knowing you have penetrated the veil of ignorance and achieved a state of enlightened understanding. You strive to be the master of your own mental domain, finding total autonomy in the vast, quiet landscapes of your own inner world.",
+                    "cn": "7号人的内心深处追求的是绝对的真理、终极的智慧以及对生命奥秘的深刻理解。你的人生动力并非来自物质的堆砌，而是来自对万事万物背后逻辑与真相的挖掘。你渴望在孤独的探索中达到一种精神上的纯净与自由，你追求的是一种能看透表象、直抵本质的洞察力。对你而言，人生的意义在于奉献、在于分享你那历经千帆的智慧、在于在离开这个世界时，能让它比你来时更美好哪怕那么一点点。你追求的是一种大隐隐于市的宁静，以及在利他过程中获得的、最终极的内心喜悦与自洽。"
+                },
+                "familyInfluence": {
+                    "en": "Your extraordinary need for solitude and your natural analytical abilities were likely shaped by your early family environment. You may have grown up in a household where you were encouraged to be independent, or perhaps you found yourself in circumstances that necessitated a high degree of internal processing to maintain a sense of safety. This early exposure to 'internal worlds' taught you that your mind is your greatest refuge and your most powerful tool, endowed you with exceptional powers of concentration and logic. However, it may have also left you with a subconscious habit of emotional distancing or a tendency to view social interactions as a potential drain on your energy. You learned to find security in your own thoughts rather than in external validation or physical comfort. Your journey involves realizing that while your internal world is vital, your external connections are the bridge through which your wisdom can truly impact and enrich the lives of others, and that true safety is found in both the depth of your soul and the warmth of human community.",
+                    "cn": "你那种对思考的偏好和对孤独的接纳，往往源于早期家庭环境中对智力发展或独立性的侧重。在成长过程中，你可能曾生活在一个鼓励阅读、钻研或者需要你通过保持安静来获得安全感的环境中；又或者，你曾感到某种无法与人言说的孤独，从而转向了内心的世界寻求慰藉。这种经历磨练了你惊人的逻辑推演能力和定力，但也可能让你在潜意识里对“亲密”和“感性”防备有加。你早年那种“在思考中寻找安全感”的模式，塑造了你如今独特的智者人格。"
+                },
+                "suggestions": {
+                    "en": "While your intellectual depth is your greatest gift, your primary life lesson is the development of 'social openness and emotional presence.' It is essential that you practice the art of sharing your insights even when they feel incomplete, and realizing that you don't have to have all the answers to be valuable. You are highly encouraged to step out of your inner sanctuary and engage with the world in a more visceral, experimental way—learning through action and emotional exchange as much as through study. Make a conscious effort to practice 'active listening' with an open heart rather than just an analytical mind; this will help to bridge the gap between your profound inner wisdom and the people who need it. Learning to trust your intuition as much as your logic will provide you with a more holistic and accurate understanding of reality. By balancing your intense need for solitude with periods of deep, authentic connection, you will find that your wisdom becomes not just broad, but deeply vital, compassionate, and life-changing for yourself and those around you.",
+                    "cn": "作为天生的分析师，你最需要面对的人生课题是“接地气”。建议你练习将你的智慧与洞察通过更平易近人的方式分享给世界，而不是永远关在自己的象牙塔里。学习去接纳那些无法用逻辑解释的、非理性的情感世界，体味人间烟火中的温情与混乱。在社交中，多尝试进行感官的体验（如美食、大自然、肢体接触），让你的灵魂从繁重的思考中暂时解脱。你会发现，当你学会向世界敞开一线心房，你那深邃的见解反而能产生更广泛、更鲜活且具有生命力的影响力。"
+                },
+                "loveStrategy": {
+                    "en": "In the world of relationships, Life Path 7 individuals are looking for the 'soulmate'—a partner who understands their need for deep privacy and high-level intellectual resonance. You view love as a spiritual journey and a quiet partnership of mutual discovery, expressing your affection through profound understanding and the shared pursuit of wisdom. You crave a relationship that feels like a sacred space of total honesty and intellectual playfulness, where your partner acts as a mirror for your highest self. However, your tendency to approach intimacy with an 'observer mindset' can sometimes lead to a dynamic where you are emotionally distant or overly critical. Your best strategy for lasting love is to find someone who is secure enough in themselves to give you the immense space you require, but who is also brave enough to challenge your logical defenses. Learn that vulnerability is not a loss of control, but a path to the deep, soul-level connection that your heart truly desires. Real love for you is about shared silence as much as shared conversation, and the mutual creation of a life defined by truth and spiritual growth.",
+                    "cn": "在情感关系中，7号人寻求的是一种超越肉体与世俗的、绝对的高阶灵魂共鸣。你不需要一个缠人的伴侣，而是一个能尊重你的个人隐私、且能在智力层面与你针锋相对或深度共舞的人。你表达爱的方式往往是深刻的理解、思想的碰撞和在关键时刻的精准点拨。然而，你的猜忌心理和对空间感的偏执有时会伤害对方的热情。最好的配对攻略是：寻找一个本身也极具内涵、且能包容你偶尔“原地失踪”式的独处需求的人。学会表达你真实的爱意，而非仅仅是交换观点，这会让你的关系更有温度。"
+                }
+            },
+            "8": {
+                "number": 8,
+                "name": {
+                    "en": "The Strategist",
+                    "cn": "掌权者"
+                },
+                "element": {
+                    "en": "Earth",
+                    "cn": "土"
+                },
+                "color": "gold",
+                "description": {
+                    "en": "Result-oriented, efficient, ambitious.",
+                    "cn": "结果导向、追求效率、充满雄心。擅长资源整合与财务管理，具大局观。"
+                },
+                "traits": {
+                    "en": [
+                        "Ambitious",
+                        "Efficient",
+                        "Visionary"
+                    ],
+                    "cn": [
+                        "野心勃勃",
+                        "执行力强",
+                        "远见卓识"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Materialistic",
+                        "Domineering"
+                    ],
+                    "cn": [
+                        "物质敏感",
+                        "权欲过强"
+                    ]
+                },
+                "impression": {
+                    "en": "The Executive radiates a powerful, confident, and highly successful energy that commands immediate respect in any setting. When you enter a social or professional environment, your presence is marked by a clear sense of authority and an unshakeable belief in your own vision. Others perceive you as being remarkably driven, strategically brilliant, and deeply capable—the kind of person who is born to lead large-scale organizations or orchestrate complex projects. You appear as the quintessential master of the material world, someone whose primary focus is the achievement of tangible goals and the creation of lasting influence. Your authoritative communication and impeccably professional appearance suggest a person of high standards and incredible executive power. However, this intense focus on outcomes and status can sometimes cause people to see you as being overly dominant, materialistic, or even insensitive to the emotional nuances of a group. People instinctively look to you for direction and leadership, but they may also feel a slight pressure to keep up with your relentless drive for excellence. Your social signature is one of power, prosperity, and an unwavering commitment to mastery and achievement.",
+                    "cn": "掌权者散发出一种强大、自信且极具专业气场的成功者气息。当你进入社交场合，那种不言自明的雄心和雷厉风行的执行力往往能迅速确立你的领导地位。你给人的第一印象通常是威严、高效且大局观极强的，人们普遍认为你是一个天生的指挥官，是那个能将混乱局面瞬间理清并带领大家走向胜利的人。那种“掌控全局”的霸气是你行走商界与社群的王牌。然而，这种强烈的结果导向有时也会让人觉得你有些势利、控制欲过强，或者认为你是一个只看重价值交换而忽视情感纽带的“冷血博弈者”。"
+                },
+                "selfPursuit": {
+                    "en": "At the soul level, a Life Path 8 individual is driven by a profound pursuit of mastery, influence, and the full actualization of their personal power in the material world. You are not interested in the small or the transitory; you crave the satisfaction of building an empire, a legacy, or a massive project that reflects your unique vision and capability. Your pursuit is defined by the quest for total autonomy through the strategic management of resources, people, and ideas. You seek to understand the underlying 'mechanics' of success, often working with a tireless dedication to refine your strategies and overcome any obstacle that stands in your path. This intense focus on achievement manifests as a deep-seated belief in the nobility of ambition and the necessity of individual excellence. For you, the ultimate meaning of life is not just found in material abundance, but in the quiet pride of knowing you have effectively manifested your will in the physical world and provided a platform of security and opportunity for many others. You strive to be the master of your own destiny, finding total satisfaction in the successful orchestration of reality's complex forces.",
+                    "cn": "8号人的灵魂中流淌着对成就、地位和物质掌控权的深刻渴望。你的人生目标是构建一个庞大的、属于自己的事业版图，并在这个过程中实现个人影响力的最大化。你极度渴望成功，但你更在乎的是这种成功背后的资源整合能力和给予周围人的保护力。对你而言，生命是一场关于效率、勇气与策略的宏大博弈，你追求的是那种在巅峰处运筹帷幄、通过自己的意志改变物质世界运行规则的淋漓感。你追求的是一种经得起时间考验的、实实在在的掌控力和影响力。"
+                },
+                "familyInfluence": {
+                    "en": "Your extraordinary drive for success and your natural executive abilities were likely forged in the crucible of your early family environment. You may have grown up in a household where the importance of financial security, professional status, or individual excellence was highly emphasized. Alternatively, you may have experienced early challenges related to a lack of resources or the presence of a powerful authority figure, which instilled in you an almost frantic need to achieve total self-reliance and control over your own environment. This early exposure to 'systems of power' taught you that your value is intrinsically tied to your capability and your tangible results, which has made you incredibly resilient and ambitious. However, it may have also left you with a subconscious fear of vulnerability and a tendency to view social interactions as a series of strategic negotiations. You learned to find security in your own strength and in the tangible manifestations of your success. Your journey involves realizing that true power is found not just in the extent of your influence, but in the depth of your character and the authenticity of your emotional connections.",
+                    "cn": "你那种对权力和财富的敏锐嗅觉，往往与早期家庭对“生存竞争”或“身份地位”的强调有关。在成长过程中，你可能目睹过财务匮乏带来的窘迫，或者是在一个极度推崇强者、或者深受某个权威人物深刻影响的环境中长大。这种经历让你早早明白了现实世界的残酷法则，培养了你惊人的抗挫力和野心。你早年那种“必须变强才能获得认可”的潜意识，既是你通往巅峰的核动力，也可能让你在成功后依然难以摆脱某种深刻的竞争焦虑感和对“失控”的内在恐惧。"
+                },
+                "suggestions": {
+                    "en": "While your executive power is your greatest gift, your primary life lesson is the development of 'inner balance and emotional wealth.' It is essential that you practice the art of finding joy in things that have no material value, and realizing that your worth is not solely dependent on your tangible achievements. You are highly encouraged to step away from your pursuit of influence and engage with your emotional and spiritual self in a more profound, non-strategic way. Make a conscious effort to practice 'active compassion' with your team and loved ones—leading through vision and empathy rather than just through authority and reward. Learning that it is okay to 'loosen the reins' and trust in the natural flow of life will provide you with a more sustainable and fulfilled sense of success. By balancing your intense pursuit of material mastery with a deep commitment to internal peace and ethical integrity, you will find that your legacy becomes not just massive, but deeply respected, humanitarian, and truly transformative.",
+                    "cn": "作为天生的经营者，你最需要修炼的课题是“内外平衡”。建议你在追求物质版图扩张的同时，也要关注内心精神家园的建设，寻找那些金钱无法买到的、纯粹的情感快乐。学习去欣赏那些“无用之美”，练习在没有目的的情况下与人单纯相处。在职场领导中，多去挖掘下属的情感潜能，尝试用愿景而非权力来激励他人。你会发现，当你学会刚柔并济、在拥有强大权力的同时保持一颗慈悲之心，你的成功才会不仅有物理的高度，更有深受他人尊敬的人格厚度。"
+                },
+                "loveStrategy": {
+                    "en": "In the world of relationships, Life Path 8 individuals are looking for the 'power partner'—someone who is as ambitious, capable, and refined as they are. You view love as a mutual partnership of growth and a shared sanctuary of total loyalty, expressing your affection through generous physical provision and the tireless desire to elevate your partner's life. You crave a relationship that feels like a solid, successful, and deeply respected union—the kind of love that provides a platform for both individuals to achieve their highest possible success. However, your tendency to approach intimacy with a 'management mindset' can sometimes lead to a dynamic where you are overly controlling or emotionally distant. Your best strategy for lasting love is to find someone who deeply respects your ambition but who is also brave enough to remind you that the most important successes are found in the quality of your emotional bond. Learn that vulnerability is the foundation of true power; by allowing your partner to see your own needs and showing them the same degree of fierce protection you give to your career, you will create a bond that is truly unshakeable. Real love for you is about the mutual orchestration of a life defined by success, love, and unwavering commitment.",
+                    "cn": "在情感世界里，8号人寻找的是一个能理解你的野心、甚至能成为你“首席顾问”的强力伴侣。你表达爱意的方式往往是大手笔的礼物、慷慨的物质供给和对对方前途的全力铺路。你会被那些优雅、得体且在事业上能独当一面的异性吸引。然而，你习惯性的“管理思维”和“谈判逻辑”常会让恋爱关系变得像合同洽谈般冰冷。最好的配对攻略是：寻找一个在精神上与你对等、但却能用柔韧的力量化解你强势气场的人。学会在爱人面前脱下铠甲，展示你真实的不安与疲惫，这才是你真正的港湾。"
+                }
+            },
+            "9": {
+                "number": 9,
+                "name": {
+                    "en": "The Humanitarian",
+                    "cn": "梦想家"
+                },
+                "element": {
+                    "en": "Fire",
+                    "cn": "火"
+                },
+                "color": "bronze",
+                "description": {
+                    "en": "Visionary, compassionate, idealistic.",
+                    "cn": "富有远见、充满同情心与理想主义。擅长精神引领，适合文化建设与教育事业。"
+                },
+                "traits": {
+                    "en": [
+                        "Compassionate",
+                        "Global-minded",
+                        "Wise"
+                    ],
+                    "cn": [
+                        "大爱心",
+                        "全球视野",
+                        "智慧"
+                    ]
+                },
+                "challenges": {
+                    "en": [
+                        "Escapist",
+                        "Over-idealistic"
+                    ],
+                    "cn": [
+                        "逃避现实",
+                        "过于理想化"
+                    ]
+                },
+                "impression": {
+                    "en": "The Humanitarian radiates a broad, compassionate, and deeply soulful energy that others find instantly inspiring. When you enter a social space, your presence is marked by a natural warmth and an unshakeable belief in the potential of humanity. Others perceive you as being remarkably Wise, tolerant, and idealistic—the kind of person who is born to lead social movements or inspire large-scale change through the power of love and understanding. You appear as the quintessential dreamer and spiritual leader, someone whose primary focus is the upliftment of the collective and the creation of a more just and harmonious world. Your compassionate communication and open demeanor suggest a person of high integrity and profound emotional depth. However, this intense focus on the 'big picture' can sometimes cause people to see you as being overly impractical, emotionally overwhelming, or even detached from the day-to-day realities of life. People instinctively turn to you for inspiration and spiritual guidance, but they may also feel a slight pressure to live up to your high ideals of universal love and sacrifice. Your social signature is one of compassion, wisdom, and an unwavering commitment to the bettering of the global human experience.",
+                    "cn": "梦想家散发出一种博大、包容且富有灵性之光的慈悲感。当你出现在社交场合，那种不分贵贱、对所有人都能表现出的深度理解与宽容往往能立刻感染整个能量场。你给人的第一印象通常是极其睿智、随和、博学且具有大爱之心的，人们普遍认为你是一个看透了世俗纷扰、追求更高精神境界的导师型人物。那种“海纳百川”的气量和你眼中对远方的渴望是你最迷人的社交标签。然而，这种过度的理想化有时也会让人觉得你有些脱离现实、不切实际，或者是一个忽视了眼前琐碎生活的“出世者”。"
+                },
+                "selfPursuit": {
+                    "en": "At the soul level, a Life Path 9 individual is driven by a profound and authentic pursuit of universal harmony, humanitarian service, and the full actualization of their spiritual wisdom. You are not interested in the small or the individual; you crave the satisfaction of contributing to a cause that is greater than yourself, finding your greatest fulfillment in the acts of giving, teaching, and healing on a global scale. Your pursuit is defined by the quest for total detachment from the ego and the realization of a life lived in service to all. You seek to understand the underlying 'oneness' of humanity, often working with a tireless dedication to bridge the gaps between different cultures, beliefs, and social classes. This intense humanitarian focus manifests as a deep-seated belief in the power of empathy and the necessity of individual sacrifice for the collective good. For you, the ultimate meaning of life is not found in personal wealth or social acclaim, but in the quiet pride of knowing you have left the world a slightly more beautiful and loving place than you found it. You strive to be a light in the dark, finding total satisfaction in the selfless expansion of your own compassionate heart.",
+                    "cn": "9号人的内心深处追求的是人类共同利益的平衡以及灵魂层面的彻底圆满。你的人生目标是越过个人的小我，投身于某种能为社会、为人类带来福祉的崇高事业中。你极度渴望追求一种精神上的透明与解脱，追求的是一种能超越物种、地域与文化的普世价值。对你而言，人生的意义在于奉献、在于分享你那历经千帆的智慧、在于在离开这个世界时，能让它比你来时更美好哪怕那么一点点。你追求的是一种大隐隐于市的宁静，以及在利他过程中获得的、最终极的内心喜悦与自洽。"
+                },
+                "familyInfluence": {
+                    "en": "Your extraordinary compassion and your natural humanitarian abilities were likely shaped by your early family environment. You may have grown up in a household where the importance of ethics, global awareness, or service to others was highly prioritized. Alternatively, you may have experienced early challenges related to loss, exclusion, or a deep sense of the world's suffering, which instilled in you an almost frantic need to understand the human condition and to find a way to heal the collective heart. This early exposure to the 'vastness of experience' taught you that your value is intrinsically tied to your capacity for empathy and your willingness to give, which has made you incredibly resilient and wise beyond your years. However, it may have also left you with a subconscious habit of over-identifying with the pain of others or a tendency to neglect your own physical and emotional boundaries. You learned to find security in the act of giving rather than in the act of receiving. Your journey involves realizing that you are worthy of care and joy even when you are not in the role of the savior, and that true healing starts with a healthy and vibrant self-compassion.",
+                    "cn": "你那种博大的同情心 and 包容力，往往源于早期家庭环境中对伦理、美德或多元文化的推崇。或者，恰恰相反，你早年经历过某种深刻的磨难、丧失或被排挤，让你早早体悟到了人生的无常与苦难，从而生发出了一种对他人的深切共情。这种经历让你拥拥有种超越年龄的成熟与智慧，让你能毫无障碍地与各种不同背景的人产生灵魂联结。你早年那种“在苦难或多元中寻找意义”的模式，塑造了你如今伟大的人道主义人格，但也可能让你在潜意识里习惯性地过度承担他人的负面情感包袱。"
+                },
+                "suggestions": {
+                    "en": "While your compassionate heart is your greatest gift, your primary life lesson is the development of 'anchored idealism and healthy self-focus.' It is essential that you practice the art of finding joy in the small, practical details of daily life, and realizing that your worth is not solely dependent on your large-scale contributions. You are highly encouraged to step back from your pursuit of universal healing and engage with your own physical, emotional, and creative needs in a more tangible, non-sacrificial way. Make a conscious effort to establish clear boundaries with your time and energy—helping others from a place of abundance rather than depletion. Learning that it is okay to 'receive' and to have individual desires will provide you with a more sustainable and fulfilled sense of purpose. By balancing your intense pursuit of humanitarian service with a deep commitment to personal well-being and grounded daily living, you will find that your vision becomes not just massive, but truly effective, sustainable, and joy-filled for both yourself and the world you serve.",
+                    "cn": "作为天生的筑梦者，你最需要面对的人生课题是“务实的落地”。建议你在关注全人类福祉的同时，也要学会脚踏实地处理好眼前的每一件生活琐事，不要忽略每一次细微的沟通。练习更多地关注自己的实际利益、边界感与身体健康，明白只有先完全健全了自己，才能更长久地帮助他人向世界敞开一线心房。在人际交往中，注意不要让你的宽容变成了无底线的纵容，甚至是逃避正面冲突的借口。你会发现，当你学会将你那高远的理想与扎实务实的行动相结合，你那博大的愿景才真正具有了改变现实的穿透力和公信力。"
+                },
+                "loveStrategy": {
+                    "en": "In the world of relationships, Life Path 9 individuals are looking for the 'spiritual soulmate'—someone who is as idealistic, romantic, and deeply compassionate as they are. You view love as a sacred union and a path of mutual spiritual evolution, expressing your affection through total acceptance and the shared pursuit of high ideals. You crave a relationship that feels like a shared sanctuary of profound honesty and intellectual playfulness, where your partner acts as a companion on your journey toward universal understanding. However, your tendency to approach intimacy with a 'savior mindset' can sometimes lead to a dynamic where you are overly sacrificial or emotionally overwhelmed by your partner's pain. Your best strategy for lasting love is to find someone who is secure enough in themselves to remind you that your only duty in love is to be your most authentic self. Learn that vulnerability is the path to true connection; by allowing your partner to see your own needs and taking the time to be cared for yourself, you will create a bond that is truly unshakeable. Real love for you is about the mutual creation of a life defined by love, wisdom, and selfless service.",
+                    "cn": "在情感世界里，9号人是最高阶的浪漫主义者。你寻找的是一个不仅能分享你的日常生活，还能分享你那些崇高理想、甚至能带你一起走向精神彼岸的灵魂伴侣。你表达爱的方式是全方位的宽容和深度的文学/哲学交流。然而，由于你太容易捕捉到对方的痛苦，你常在不经意间把恋爱关系变成了“心理救助”。最好的配对攻略是：寻找一个思维活跃、脚踏实地且能适时把你拉回现实、提醒你享受当下感利和乐趣的人。学会在一段关系中索取、而非仅仅是一味给出，当你学会做一个真实、有私欲的人时，你的爱才更加鲜活而有韧性。"
+                }
+            }
+        }
+    },
+    "mbtiTypes": {
+        "INTJ": {
+            "en": "Architect",
+            "cn": "建筑师"
+        },
+        "INTP": {
+            "en": "Logician",
+            "cn": "逻辑学家"
+        },
+        "ENTJ": {
+            "en": "Commander",
+            "cn": "指挥官"
+        },
+        "ENTP": {
+            "en": "Debater",
+            "cn": "辩论家"
+        },
+        "INFJ": {
+            "en": "Advocate",
+            "cn": "提倡者"
+        },
+        "INFP": {
+            "en": "Mediator",
+            "cn": "调停者"
+        },
+        "ENFJ": {
+            "en": "Protagonist",
+            "cn": "主人公"
+        },
+        "ENFP": {
+            "en": "Campaigner",
+            "cn": "竞选者"
+        },
+        "ISTJ": {
+            "en": "Logistician",
+            "cn": "物流师"
+        },
+        "ISFJ": {
+            "en": "Defender",
+            "cn": "守卫者"
+        },
+        "ESTJ": {
+            "en": "Executive",
+            "cn": "总经理"
+        },
+        "ESFJ": {
+            "en": "Consul",
+            "cn": "执政官"
+        },
+        "ISTP": {
+            "en": "Virtuoso",
+            "cn": "鉴赏家"
+        },
+        "ISFP": {
+            "en": "Adventurer",
+            "cn": "探险家"
+        },
+        "ESTP": {
+            "en": "Entrepreneur",
+            "cn": "企业家"
+        },
+        "ESFP": {
+            "en": "Entertainer",
+            "cn": "表演者"
+        }
+    }
+}

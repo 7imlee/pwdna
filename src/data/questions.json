@@ -1,0 +1,1214 @@
+{
+  "partA": {
+    "name": {
+      "en": "Work Style",
+      "cn": "工作风格"
+    },
+    "description": {
+      "en": "Your behavioral tendencies",
+      "cn": "你的行为倾向"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": {
+          "en": "In meetings, I tend to:",
+          "cn": "在会议中，我倾向于："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Take charge",
+              "cn": "主导大局"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Engage team",
+              "cn": "调动团队"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Analyze data",
+              "cn": "分析数据"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Seek consensus",
+              "cn": "寻求共识"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": {
+          "en": "When presenting, I:",
+          "cn": "在做演示时，我："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Focus on results",
+              "cn": "专注于结果"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Tell stories",
+              "cn": "讲述故事"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Show details",
+              "cn": "展示细节"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Ensure harmony",
+              "cn": "确保和谐"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "question": {
+          "en": "At deadlines, I:",
+          "cn": "在截止日期前，我："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Push faster",
+              "cn": "加速推进"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Keep morale up",
+              "cn": "维持士气"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Check accuracy",
+              "cn": "检查准确性"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Support others",
+              "cn": "支持他人"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "question": {
+          "en": "Facing criticism, I:",
+          "cn": "面对批评时，我："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Defend position",
+              "cn": "捍卫立场"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Keep rapport",
+              "cn": "保持关系"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Request data",
+              "cn": "索取数据"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Accept calmly",
+              "cn": "冷静接受"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "question": {
+          "en": "I am energized by:",
+          "cn": "令我兴奋的是："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Hitting targets",
+              "cn": "达成目标"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "New ideas",
+              "cn": "新奇想法"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Complex logic",
+              "cn": "复杂逻辑"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Stable environment",
+              "cn": "稳定环境"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "question": {
+          "en": "In negotiations, I:",
+          "cn": "在谈判中，我："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "State firmly",
+              "cn": "态度坚定"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Use charm",
+              "cn": "运用魅力"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Use facts",
+              "cn": "运用事实"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Avoid conflict",
+              "cn": "避免冲突"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "question": {
+          "en": "With new tasks, I:",
+          "cn": "面对新任务时，我："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Act now",
+              "cn": "立即行动"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Talk first",
+              "cn": "先讨论"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Research first",
+              "cn": "先研究"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Plan first",
+              "cn": "先计划"
+            },
+            "value": "S"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "question": {
+          "en": "Others see me as:",
+          "cn": "别人看我："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Goal-driven",
+              "cn": "目标驱动"
+            },
+            "value": "D"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "High energy",
+              "cn": "精力充沛"
+            },
+            "value": "I"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Precise",
+              "cn": "严谨精确"
+            },
+            "value": "C"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Reliable",
+              "cn": "踏实可靠"
+            },
+            "value": "S"
+          }
+        ]
+      }
+    ]
+  },
+  "partB": {
+    "name": {
+      "en": "Energy",
+      "cn": "能量"
+    },
+    "description": {
+      "en": "How you recharge",
+      "cn": "你如何充电"
+    },
+    "questions": [
+      {
+        "id": 9,
+        "question": {
+          "en": "After work, I prefer:",
+          "cn": "下班后，我喜欢："
+        },
+        "type": "binary",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Socializing",
+              "cn": "社交聚会"
+            },
+            "value": "E"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Solo time",
+              "cn": "独处时光"
+            },
+            "value": "I"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "question": {
+          "en": "When solving, I prefer:",
+          "cn": "解决问题时，我喜欢："
+        },
+        "type": "binary",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Brainstorming",
+              "cn": "头脑风暴"
+            },
+            "value": "E"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Thinking alone",
+              "cn": "独自思考"
+            },
+            "value": "I"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "question": {
+          "en": "During breaks, I:",
+          "cn": "休息时间，我："
+        },
+        "type": "binary",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Talk to people",
+              "cn": "找人聊天"
+            },
+            "value": "E"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Enjoy quiet",
+              "cn": "享受安静"
+            },
+            "value": "I"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "question": {
+          "en": "At networking, I:",
+          "cn": "在社交场合，我："
+        },
+        "type": "binary",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Meet many",
+              "cn": "结识多人"
+            },
+            "value": "E"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Few deep talks",
+              "cn": "少数深谈"
+            },
+            "value": "I"
+          }
+        ]
+      }
+    ]
+  },
+  "partC": {
+    "name": {
+      "en": "Motivation",
+      "cn": "动机"
+    },
+    "description": {
+      "en": "What drives you",
+      "cn": "你的驱动力"
+    },
+    "questions": [
+      {
+        "id": 13,
+        "question": {
+          "en": "My greatest drive is:",
+          "cn": "我最大的动力是："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Getting results",
+              "cn": "达成结果"
+            },
+            "value": "achievement",
+            "emoji": "🎯"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Helping others",
+              "cn": "帮助他人"
+            },
+            "value": "relationship",
+            "emoji": "🤝"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Perfecting skills",
+              "cn": "磨练技能"
+            },
+            "value": "understanding",
+            "emoji": "🧠"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Secure future",
+              "cn": "安稳未来"
+            },
+            "value": "security",
+            "emoji": "🛡️"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "question": {
+          "en": "I am satisfied when:",
+          "cn": "我感到满足是在："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Targets hit",
+              "cn": "目标达成"
+            },
+            "value": "achievement",
+            "emoji": "🎯"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Team is happy",
+              "cn": "团队快乐"
+            },
+            "value": "relationship",
+            "emoji": "🤝"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Learning new things",
+              "cn": "学到新知"
+            },
+            "value": "understanding",
+            "emoji": "🧠"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Role is safe",
+              "cn": "岗位安稳"
+            },
+            "value": "security",
+            "emoji": "🛡️"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "question": {
+          "en": "Preferred reward:",
+          "cn": "偏好的奖励："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Promotion/Bonus",
+              "cn": "晋升/奖金"
+            },
+            "value": "achievement",
+            "emoji": "🎯"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Team dinner",
+              "cn": "团队聚餐"
+            },
+            "value": "relationship",
+            "emoji": "🤝"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Specialist training",
+              "cn": "专业培训"
+            },
+            "value": "understanding",
+            "emoji": "🧠"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Better benefits",
+              "cn": "更好福利"
+            },
+            "value": "security",
+            "emoji": "🛡️"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "question": {
+          "en": "Work success to me means:",
+          "cn": "对我而言，工作成功意味着："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Overcoming obstacles",
+              "cn": "克服障碍"
+            },
+            "value": "achievement",
+            "emoji": "🎯"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Lasting bonds",
+              "cn": "长久纽带"
+            },
+            "value": "relationship",
+            "emoji": "🤝"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Gaining mastery",
+              "cn": "获得精通"
+            },
+            "value": "understanding",
+            "emoji": "🧠"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Financial stability",
+              "cn": "财务稳定"
+            },
+            "value": "security",
+            "emoji": "🛡️"
+          }
+        ]
+      }
+    ]
+  },
+  "partD": {
+    "name": {
+      "en": "Risk & Role",
+      "cn": "风险与角色"
+    },
+    "description": {
+      "en": "How you function",
+      "cn": "你的运作方式"
+    },
+    "questions": [
+      {
+        "id": 17,
+        "question": {
+          "en": "My risk style:",
+          "cn": "我的风险风格："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Drive-aggressive",
+              "cn": "积极进攻"
+            },
+            "value": "attack"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Steady-balanced",
+              "cn": "稳健平衡"
+            },
+            "value": "balance"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Safety-first",
+              "cn": "防守避险"
+            },
+            "value": "defense"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "question": {
+          "en": "I prefer to lead:",
+          "cn": "我更喜欢领导："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Whole company",
+              "cn": "整个公司"
+            },
+            "value": "Lv4"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Large team",
+              "cn": "大型团队"
+            },
+            "value": "Lv3"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Project group",
+              "cn": "项目小组"
+            },
+            "value": "Lv2"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Individual effort",
+              "cn": "个人努力"
+            },
+            "value": "Lv1"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "question": {
+          "en": "My ideal role is:",
+          "cn": "我理想的角色是："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Decision maker",
+              "cn": "决策者"
+            },
+            "value": "Lv4"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Team coordinator",
+              "cn": "团队协调"
+            },
+            "value": "Lv3"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Subject expert",
+              "cn": "领域专家"
+            },
+            "value": "Lv2"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Execution support",
+              "cn": "执行支持"
+            },
+            "value": "Lv1"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "question": {
+          "en": "Faced with sudden change:",
+          "cn": "面对突发变化："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Launch drive",
+              "cn": "发起进攻"
+            },
+            "value": "attack"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Find balance",
+              "cn": "平衡应对"
+            },
+            "value": "balance"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Secure assets",
+              "cn": "保全资产"
+            },
+            "value": "defense"
+          }
+        ]
+      }
+    ]
+  },
+  "partE": {
+    "name": {
+      "en": "Thinking",
+      "cn": "思维"
+    },
+    "description": {
+      "en": "Information processing",
+      "cn": "信息处理方式"
+    },
+    "questions": [
+      {
+        "id": 21,
+        "question": {
+          "en": "I focus most on:",
+          "cn": "我最关注的是："
+        },
+        "type": "binary",
+        "dimension": "SN",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Practical facts",
+              "cn": "实际事实"
+            },
+            "value": "S"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Future ideas",
+              "cn": "未来构想"
+            },
+            "value": "N"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "question": {
+          "en": "I decide using:",
+          "cn": "我决策倾向用："
+        },
+        "type": "binary",
+        "dimension": "TF",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Cold logic",
+              "cn": "理智逻辑"
+            },
+            "value": "T"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Human values",
+              "cn": "人情价值"
+            },
+            "value": "F"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "question": {
+          "en": "My lifestyle is:",
+          "cn": "我的生活方式："
+        },
+        "type": "binary",
+        "dimension": "JP",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Structured/Planned",
+              "cn": "井然有序"
+            },
+            "value": "J"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Flexible/Casual",
+              "cn": "灵活随性"
+            },
+            "value": "P"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "question": {
+          "en": "I gain energy from:",
+          "cn": "我获取能量通过："
+        },
+        "type": "binary",
+        "dimension": "EI",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Outer activity",
+              "cn": "外部活动"
+            },
+            "value": "E"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Inner reflection",
+              "cn": "内心反思"
+            },
+            "value": "I"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "question": {
+          "en": "I prefer details that are:",
+          "cn": "我偏好的细节是："
+        },
+        "type": "binary",
+        "dimension": "SN",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Real/Tangible",
+              "cn": "真实具体"
+            },
+            "value": "S"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Theoretic/Global",
+              "cn": "理论全局"
+            },
+            "value": "N"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "question": {
+          "en": "My feedback style:",
+          "cn": "我的反馈风格："
+        },
+        "type": "binary",
+        "dimension": "TF",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Direct/Honest",
+              "cn": "直接坦诚"
+            },
+            "value": "T"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Warm/Gentle",
+              "cn": "温和关怀"
+            },
+            "value": "F"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "question": {
+          "en": "Meeting deadlines via:",
+          "cn": "达成期限通过："
+        },
+        "type": "binary",
+        "dimension": "JP",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Strict scheduling",
+              "cn": "严格计划"
+            },
+            "value": "J"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Last-minute dive",
+              "cn": "最后冲刺"
+            },
+            "value": "P"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "question": {
+          "en": "Work talk should be:",
+          "cn": "工作沟通应当："
+        },
+        "type": "binary",
+        "dimension": "EI",
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Broad/Public",
+              "cn": "公开广泛"
+            },
+            "value": "E"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Specific/Private",
+              "cn": "私密具体"
+            },
+            "value": "I"
+          }
+        ]
+      }
+    ]
+  },
+  "partF": {
+    "name": {
+      "en": "Collaboration",
+      "cn": "团队协作"
+    },
+    "description": {
+      "en": "Value alignment",
+      "cn": "价值观契合度"
+    },
+    "questions": [
+      {
+        "id": 29,
+        "question": {
+          "en": "Team success depends on:",
+          "cn": "团队成功取决于："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Clear leadership",
+              "cn": "明确的领导"
+            },
+            "value": "Lv3"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Shared values",
+              "cn": "共同价值观"
+            },
+            "value": "relationship"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Standard rules",
+              "cn": "标准流程"
+            },
+            "value": "security"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Individual talent",
+              "cn": "个人才华"
+            },
+            "value": "achievement"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "question": {
+          "en": "How I solve team conflict:",
+          "cn": "如何解决团队冲突："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Command resolve",
+              "cn": "指令式解决"
+            },
+            "value": "attack"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Open dialogue",
+              "cn": "开放式对话"
+            },
+            "value": "balance"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Follow guidelines",
+              "cn": "遵循准则"
+            },
+            "value": "defense"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Wait for calm",
+              "cn": "等待冷静"
+            },
+            "value": "balance"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "question": {
+          "en": "My work value:",
+          "cn": "我的工作价值观："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Growth/Impact",
+              "cn": "成长与活力"
+            },
+            "value": "achievement"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Trust/Unity",
+              "cn": "信任与团结"
+            },
+            "value": "relationship"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Honor/Logic",
+              "cn": "荣誉与逻辑"
+            },
+            "value": "understanding"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Peace/Security",
+              "cn": "和平与安全"
+            },
+            "value": "security"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "question": {
+          "en": "Preferred team culture:",
+          "cn": "偏好的团队文化："
+        },
+        "options": [
+          {
+            "label": "A",
+            "text": {
+              "en": "Fast/Competitive",
+              "cn": "快速竞争"
+            },
+            "value": "attack"
+          },
+          {
+            "label": "B",
+            "text": {
+              "en": "Warm/Social",
+              "cn": "温馨社交"
+            },
+            "value": "balance"
+          },
+          {
+            "label": "C",
+            "text": {
+              "en": "Deep/Expert",
+              "cn": "专业深耕"
+            },
+            "value": "understanding"
+          },
+          {
+            "label": "D",
+            "text": {
+              "en": "Safe/Stable",
+              "cn": "安全稳定"
+            },
+            "value": "defense"
+          }
+        ]
+      }
+    ]
+  }
+}
